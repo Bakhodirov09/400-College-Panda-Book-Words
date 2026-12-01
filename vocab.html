@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Add viewport meta tag for mobile responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Vocabulary</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        user-select: none;
+        box-sizing: border-box;
+    }
+    body {
+        background: #1e1e1e;
+        font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        color: white;
+        max-width: 100vw;
+        overflow-x: hidden;
+        padding-bottom: 70px;
+    }
+
+    header {
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        background-color: #665555ba;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+
+    .back {
+        background: gray;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        display: inline-block;
+        font-size: 25px;
+        text-align: center;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main .word-div {
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    main .word-div.active {
+        display: flex;
+    }
+
+    main .word-div div {
+        background-color: #23262f;
+        border-radius: 20px;
+    }
+
+    main .word-div .image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    main .word-div .image img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    main .word-div .word {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        height: auto;
+        padding: 20px;
+        font-size: 25px;
+        font-weight: 700;
+    }
+
+    main .word-div .word p {
+        flex: 1;
+        min-width: 0;
+        margin: 10px;
+        word-break: break-word;
+    }
+
+    .speak-word {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        flex: none;
+        margin: 0 10px 0 0;
+        padding: 0;
+        border: 1px solid #e5b900;
+        border-radius: 50%;
+        background: #ffcf00;
+        color: #141416;
+        cursor: pointer;
+    }
+
+    .speak-word:hover { background: #ffdc36; }
+    .speak-word ion-icon { font-size: 23px; }
+
+    main .word-div .translations {
+        height: auto;
+        min-height: 50px;
+        padding: 20px;
+    }
+
+    main .word-div .translations strong {
+        font-size: 25px;
+        display: block;
+        margin: 10px;
+    }
+
+    main .word-div .translations hr {
+        margin: 20px 0 20px 0;
+    }
+
+    main .word-div .translations .meaning p {
+        opacity: 50%;
+    }
+
+    footer .carousel {
+        position: fixed;
+        z-index: 2;
+        bottom: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        height: 70px;
+        padding: 20px;
+        background-color: #23262f;
+    }
+
+    footer .carousel button {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        font-size: 20px;
+        border: none;
+        background: #ffcf00;
+        opacity: 50%;
+        cursor: not-allowed;
+    }
+
+    footer .carousel button.active {
+        opacity: 100%;
+        cursor: pointer;
+    }
+
+    .words {
+        display: none;
+    }
+
+    .words.active {
+        display: block;
+    }
+
+    .section-picker { display: none; }
+    .section-picker.active { display: block; }
+    .study-sections { display: grid; gap: 14px; }
+    .study-section {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        padding: 20px;
+        border: 1px solid #414552;
+        border-radius: 16px;
+        background: #23262f;
+        color: white;
+        text-align: left;
+        cursor: pointer;
+    }
+    .study-section:hover { border-color: #ffcf00; }
+    .study-section strong { font-size: 20px; }
+    .study-section span { color: #b7bac3; }
+
+    .success {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        background-color: #23262f;
+        display: flex;
+        justify-content: space-between;
+        padding: 24px;
+    }
+
+    .error {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        background-color: #23262f;
+        display: flex;
+        justify-content: space-between;
+        padding: 24px;
+    }
+
+    .result-card {
+        display: none;
+        flex-direction: column;
+        -moz-box-align: center;
+        align-items: center;
+        -moz-box-pack: center;
+        justify-content: center;
+        height: 100vh;
+        width: 100%;
+        position: relative;
+    }
+
+    .result-card h2 {
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .result-card.active {
+        display: flex;
+    }
+
+    .actions {
+        position: absolute;
+        bottom: 24px;
+        right: 24px;
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .actions button {
+        min-height: 48px;
+        padding: 0 20px;
+        border: 1px solid transparent;
+        border-radius: 14px;
+        font: 600 15px 'Inter', system-ui, sans-serif;
+        cursor: pointer;
+        transition: transform .15s ease, background-color .15s ease, border-color .15s ease;
+    }
+
+    .actions button:hover { transform: translateY(-2px); }
+
+    .actions .start {
+        background: #ffcf00;
+        color: #23262f;
+    }
+
+    .actions .start:hover { background: #ffdc36; }
+
+    .actions .again {
+        background: #353945;
+        border-color: #4a5060;
+        color: #ffcf00;
+    }
+
+    .actions .again:hover { background: #414756; }
+
+    @media only screen and (max-width: 480px) {
+        .actions { right: 15px; bottom: 18px; left: 15px; }
+        .actions button { padding: 0 15px; }
+    }
+
+    .checking-page {
+        display: none;
+        max-width: 420px;
+        margin: auto;
+        padding-bottom: 40px;
+    }
+
+    .checking-page.active {
+        display: inline;
+    }
+
+    .top-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px;
+        background: #1b1e26;
+    }
+
+    .close-btn {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 18px;
+    }
+
+    .round {
+        font-weight: 600;
+    }
+
+    .progress {
+        opacity: 0.7;
+    }
+
+    .instruction {
+        padding: 16px;
+        font-size: 15px;
+        opacity: 0.85;
+    }
+
+    .image-card {
+        background: #23262f;
+        border-radius: 16px;
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .image-card img {
+        max-width: 180px;
+    }
+
+    .translation {
+        text-align: center;
+        margin: 24px 0;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .letters {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .letter-input {
+        width: 40px;
+        height: 50px;
+        border-radius: 8px;
+        background: #2a2e3a;
+        border: 2px solid transparent;
+        text-align: center;
+        font-size: 20px;
+        color: white;
+        outline: none;
+        transition: background cubic-bezier(.25,0,.3,1);
+        transition-duration: .1s;
+    }
+
+    .letter-input:focus {
+        border: 1px solid #ffcf00;
+        background-color: #ffcf00;
+        color: #141416;
+    }
+
+    .letter-input.correct {
+        background: #3cb371;
+        color: black;
+    }
+
+    .letter-input.wrong {
+        background: #ff5c5c;
+        color: white;
+    }
+
+    .letter-input.space {
+        background: #414552;
+    }
+
+    .test {
+        background: #23262f;
+        border-radius: 20px;
+        padding: 5px 0 35px 0;
+    }
+
+    .check-by-spelling {
+        display: none;
+    }
+
+    .check-by-spelling.active {
+        display: block;
+    }
+
+    .check-by-choosing {
+        display: none;
+    }
+
+    .check-by-choosing.active {
+        display: block;
+    }
+
+    .check-by-matching { display: none; }
+    .check-by-matching.active { display: block; }
+    .choice-list { display: grid; gap: 10px; padding: 0 16px 20px; }
+    .choice-option, .match-item {
+        width: 100%; min-height: 48px; padding: 12px 16px; border: 1px solid #414552;
+        border-radius: 12px; background: #2a2e3a; color: white; text-align: left;
+        font-size: 16px; cursor: pointer;
+    }
+    .choice-option:disabled, .match-item:disabled { cursor: default; opacity: .8; }
+    .choice-option.correct, .match-item.matched { background: #28563e; border-color: #3cb371; }
+    .choice-option.wrong, .match-item.wrong { background: #63313a; border-color: #ff5c5c; }
+    .match-board { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .match-column { display: grid; align-content: start; gap: 10px; }
+    .match-item.selected { outline: 2px solid #ffcf00; }
+    .round-note, .answer-feedback { padding: 0 16px 16px; text-align: center; }
+    .final-results { padding: 24px; }
+    .final-results li { margin: 10px 0; }
+
+    .check-page.active {
+        display: block;
+    }
+
+    .check-page {
+        display: none;
+    }
+
+    .check-btn {
+        position: fixed;
+        bottom: 0;
+        right: 0;
+        padding: 20px;
+    }
+
+    .check-btn button {
+        width: 250px;
+        height: 48px;
+        -moz-box-align: centre;
+        border-radius: 16px;
+        background: #ffcf00;
+        color: #23262f;
+        outline: none;
+        border: none;
+        font-size: 15px;
+        font-weight: 500;
+        transition: .1s background cubic-bezier(.25,0,.3,1);
+        cursor: pointer;
+    }
+
+    .check {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        margin: 20px;
+        width: 250px;
+        height: 48px;
+        -moz-box-align: centre;
+        border-radius: 16px;
+        background: #353945;
+        color: #23262f;
+        outline: none;
+        border: none;
+        font-size: 15px;
+        font-weight: 500;
+        transition: .1s background cubic-bezier(.25,0,.3,1);
+        cursor: not-allowed;
+    }
+
+    .check.active {
+        background: #ffcf00;
+        cursor: pointer;
+    }
+
+    .loader {
+      width: 15px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      border: 8px solid #0000;
+      border-right-color: #ffa50097;
+      position: relative;
+      animation: l24 1s infinite linear;
+    }
+    .loader:before,
+    .loader:after {
+      content: "";
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
+      border: inherit;
+      animation: inherit;
+      animation-duration: 2s;
+    }
+    .loader:after {
+      animation-duration: 4s;
+    }
+    @keyframes l24 {
+      100% {transform: rotate(1turn)}
+    }
+
+    @media only screen and (max-width: 480px) {
+        header {
+            padding: 12px 15px;
+        }
+
+        main {
+            padding: 15px;
+        }
+
+        main .word-div {
+            gap: 15px;
+        }
+
+        main .word-div .word,
+        main .word-div .translations {
+            padding: 15px;
+        }
+
+        main .word-div .word p,
+        main .word-div .translations strong {
+            font-size: 22px;
+        }
+
+        .back {
+            width: 36px;
+            height: 36px;
+            font-size: 22px;
+        }
+
+        .task p,
+        .count p {
+            font-size: 16px;
+        }
+    }
+
+    /* For very small iPhones (like iPhone SE) */
+    @media only screen and (max-width: 375px) {
+        main .word-div .word p,
+        main .word-div .translations strong {
+            font-size: 20px;
+        }
+
+        main {
+            padding: 12px;
+        }
+
+        main .word-div .word,
+        main .word-div .translations {
+            padding: 12px;
+        }
+    }
+
+</style>
+<body>
+<header>
+    <div class="back">
+        <span class="back">←</span>
+    </div>
+
+    <div class="task">
+        <p>Task 1</p>
+    </div>
+
+    <div class="count">
+        <p>1/10</p>
+    </div>
+
+</header>
+<main>
+    <audio id="wordAudio" preload="none" hidden></audio>
+    <div class="section-picker active" id="sectionPicker">
+        <div class="instruction"><p>Choose a section to study</p></div>
+        <div class="study-sections" id="studySections"></div>
+    </div>
+
+    <div class="words">
+
+    </div>
+
+    <div class="result-card">
+        <img
+            src="https://web-student.inter-nation.uz/_next/image?url=/images/lesson/good_job.png&w=384&q=75"
+            alt="Good job"
+            width="260"
+            height="260"
+        >
+
+        <h2>
+            Good job! <br>
+            You have learned <strong class="good_job_counter">7</strong> words
+        </h2>
+
+        <p>Are you ready to be checked? Good luck!</p>
+
+        <div class="actions">
+            <button class="again">Learn again</button>
+            <button class="start">Start checking</button>
+        </div>
+    </div>
+
+    <div class="check-by-spelling">
+        <div class="instruction">
+            <p>Write the English word for this translation</p>
+        </div>
+        <div class="check-page active" id="translationQuestion">
+            <div class="test">
+                <div class="translation"><p id="translationPrompt"></p></div>
+                <div class="letters" id="translationLetters" aria-label="Write the English word"></div>
+                <p class="answer-feedback" id="translationFeedback" role="status"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="check-by-choosing">
+        <div class="instruction">
+            <p>Choose the correct translation</p>
+        </div>
+        <div class="check-page active" id="choiceQuestion">
+            <div class="translation"><p id="choicePrompt"></p></div>
+            <div class="choice-list" id="choiceOptions"></div>
+            <p class="answer-feedback" id="choiceFeedback" role="status"></p>
+        </div>
+    </div>
+
+    <div class="check-by-matching">
+        <div class="instruction">
+            <p>Match each word with its translation</p>
+        </div>
+        <div class="check-page active" id="matchingQuestion">
+            <p class="round-note" id="matchRound"></p>
+            <div class="match-board">
+                <div class="match-column" id="matchWords"></div>
+                <div class="match-column" id="matchTranslations"></div>
+            </div>
+            <p class="answer-feedback" id="matchFeedback" role="status"></p>
+        </div>
+    </div>
+
+    <div class="check-btn" hidden><button type="button">Check</button></div>
+    <div class="result-card" id="finalResult">
+        <h2>Week results</h2>
+        <p id="resultSummary"></p>
+        <ul class="final-results" id="resultList"></ul>
+        <div class="actions"><button class="again" type="button">Study again</button></div>
+    </div>
+
+
+
+</main>
+<footer>
+    <div class="carousel" style="display:none">
+        <div class="left">
+            <button class="" disabled="" aria-label="Previous word">←</button>
+        </div>
+        <div class="count">
+            <p></p>
+        </div>
+        <div class="right">
+            <button class="active" aria-label="Next word">→</button>
+        </div>
+    </div>
+</footer>
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+<script type="module">
+    import { loadSections, getLang, translation, shuffle, loadErrorMarkup } from './vocab-loader.js';
+
+    const query = new URLSearchParams(location.search);
+    const requestedWeek = Number(query.get('week') || 1);
+    const $ = selector => document.querySelector(selector);
+    const pageHeader = $('header');
+    const wordAudio = $('#wordAudio');
+    const sectionPicker = $('#sectionPicker');
+    const sectionGrid = $('#studySections');
+    const wordList = $('.words');
+    const carousel = $('.carousel');
+    const checkControl = $('.check-btn');
+    const checkButton = $('.check-btn button');
+    const stageElements = {
+        write: $('.check-by-spelling'),
+        choose: $('.check-by-choosing'),
+        match: $('.check-by-matching'),
+    };
+
+    let words = [];
+    let weekWords = [];
+    let studyIndex = 0;
+    let selectedSection = null;
+    let language = getLang();
+    let questionWords = [];
+    let questionIndex = 0;
+    let results = new Map();
+    let matchingBatches = [];
+    let matchingBatchIndex = 0;
+    let matchingRemaining = new Set();
+    let selectedWordId = null;
+    let selectedTranslationId = null;
+    let matchingCanContinue = false;
+
+    function speakWithBrowserVoice(word) {
+        if (!('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(word);
+        const voices = window.speechSynthesis.getVoices();
+        const englishVoices = voices.filter(voice => voice.lang.toLowerCase().startsWith('en'));
+        const googleVoice = englishVoices.find(voice => /google/i.test(voice.name));
+        utterance.voice = googleVoice || englishVoices[0] || null;
+        utterance.lang = utterance.voice?.lang || 'en-US';
+        window.speechSynthesis.speak(utterance);
+    }
+
+    function playWordAudio(item) {
+        if (requestedWeek > 5 || !item) return;
+        const audioPath = `audio/tts/${item.id}.mp3`;
+        let fallbackStarted = false;
+        const fallback = () => {
+            if (fallbackStarted) return;
+            fallbackStarted = true;
+            speakWithBrowserVoice(item.word);
+        };
+        wordAudio.pause();
+        wordAudio.currentTime = 0;
+        wordAudio.src = audioPath;
+        wordAudio.onerror = fallback;
+        wordAudio.play().catch(fallback);
+    }
+
+    function playAnswerSound(correct) {
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            const context = new AudioContextClass();
+            const oscillator = context.createOscillator();
+            const gain = context.createGain();
+            const now = context.currentTime;
+            oscillator.type = 'sine';
+            oscillator.frequency.setValueAtTime(correct ? 520 : 250, now);
+            oscillator.frequency.linearRampToValueAtTime(correct ? 760 : 165, now + 0.18);
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.linearRampToValueAtTime(0.12, now + 0.025);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.24);
+            oscillator.connect(gain);
+            gain.connect(context.destination);
+            oscillator.start(now);
+            oscillator.stop(now + 0.25);
+            oscillator.addEventListener('ended', () => context.close(), { once: true });
+        } catch (error) {
+            console.warn('Audio feedback is unavailable in this browser.', error);
+        }
+    }
+
+    function createTranslationBoxes(answerLength) {
+        const container = $('#translationLetters');
+        container.replaceChildren();
+        for (let i = 0; i < answerLength; i += 1) {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.maxLength = 1;
+            input.autocomplete = 'off';
+            input.className = 'letter-input';
+            input.setAttribute('aria-label', 'English word character');
+            input.addEventListener('input', () => {
+                input.classList.toggle('space', input.value === ' ');
+                if (input.value && input.nextElementSibling) input.nextElementSibling.focus();
+            });
+            input.addEventListener('keydown', event => {
+                if (event.key === 'Backspace' && !input.value && input.previousElementSibling) {
+                    event.preventDefault();
+                    input.previousElementSibling.focus();
+                    input.previousElementSibling.value = '';
+                    input.previousElementSibling.classList.remove('space');
+                }
+            });
+            input.addEventListener('paste', event => {
+                const pasted = event.clipboardData?.getData('text');
+                if (!pasted) return;
+                event.preventDefault();
+                let target = input;
+                for (const character of pasted) {
+                    if (!target) break;
+                    target.value = character;
+                    target.classList.toggle('space', character === ' ');
+                    target = target.nextElementSibling;
+                }
+                (target || container.lastElementChild)?.focus();
+            });
+            container.append(input);
+        }
+    }
+
+    function translationBoxValue() {
+        return [...$('#translationLetters').querySelectorAll('input')].map(input => input.value).join('');
+    }
+
+    function normalizeAnswer(value) {
+        return String(value || '').toLocaleLowerCase().normalize('NFKC')
+            .replace(/[.,;:!?(){}"']/g, ' ').replace(/[\[\]]/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+
+    function buildStudyCards() {
+        wordList.replaceChildren();
+        words.forEach((item, index) => {
+            const card = document.createElement('article');
+            card.className = `word-div${index === 0 ? ' active' : ''}`;
+            const wordBlock = document.createElement('div');
+            wordBlock.className = 'word';
+            const wordText = document.createElement('p');
+            wordText.textContent = item.word;
+            wordBlock.append(wordText);
+            if (requestedWeek <= 5) {
+                const speakButton = document.createElement('button');
+                speakButton.type = 'button';
+                speakButton.className = 'speak-word';
+                speakButton.innerHTML = '<ion-icon name="volume-high-outline" aria-hidden="true"></ion-icon>';
+                speakButton.setAttribute('aria-label', `Listen to ${item.word}`);
+                speakButton.title = `Listen to ${item.word}`;
+                speakButton.addEventListener('click', () => playWordAudio(item));
+                wordBlock.append(speakButton);
+            }
+
+            const translationBlock = document.createElement('div');
+            translationBlock.className = 'translations';
+            const translationText = document.createElement('strong');
+            translationText.textContent = translation(item, language) || 'Translation unavailable';
+            const separator = document.createElement('hr');
+            const meaning = document.createElement('div');
+            meaning.className = 'meaning';
+            const meaningText = document.createElement('p');
+            meaningText.textContent = item.def || '';
+            meaning.append(meaningText);
+            translationBlock.append(translationText, separator, meaning);
+            card.append(wordBlock, translationBlock);
+            wordList.append(card);
+        });
+        updateStudyProgress();
+    }
+
+    function updateStudyProgress() {
+        const studyCards = [...document.querySelectorAll('.word-div')];
+        studyCards.forEach((card, index) => card.classList.toggle('active', index === studyIndex));
+        const progress = `${studyIndex + 1}/${words.length}`;
+        $('header .count p').textContent = progress;
+        $('.carousel .count p').textContent = progress;
+        const previous = $('.carousel .left button');
+        const next = $('.carousel .right button');
+        previous.disabled = studyIndex === 0;
+        previous.classList.toggle('active', studyIndex > 0);
+        next.disabled = false;
+        next.classList.add('active');
+        if (requestedWeek <= 5) playWordAudio(words[studyIndex]);
+    }
+
+    function finishStudy() {
+        wordList.classList.remove('active');
+        carousel.style.display = 'none';
+        pageHeader.style.display = 'none';
+        $('.result-card').classList.add('active');
+    }
+
+    function moveStudy(delta) {
+        if (!wordList.classList.contains('active') || selectedSection === null) return;
+        const nextIndex = studyIndex + delta;
+        if (nextIndex < 0) return;
+        if (nextIndex >= words.length) {
+            finishStudy();
+            return;
+        }
+        studyIndex = nextIndex;
+        updateStudyProgress();
+    }
+
+    function hideChecks() {
+        Object.values(stageElements).forEach(element => element.classList.remove('active'));
+    }
+
+    function setCheckButton(label, enabled = true) {
+        checkButton.textContent = label;
+        checkButton.disabled = !enabled;
+        checkControl.hidden = false;
+    }
+
+    function renderSectionPicker() {
+        sectionGrid.replaceChildren();
+        const ranges = [
+            { start: 0, end: Math.min(10, weekWords.length) },
+            { start: 10, end: Math.min(20, weekWords.length) },
+            { start: 20, end: weekWords.length },
+        ].filter(range => range.start < range.end);
+
+        ranges.forEach((range, index) => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'study-section';
+            const title = document.createElement('strong');
+            title.textContent = `Section ${index + 1}`;
+            const span = document.createElement('span');
+            span.textContent = `Words ${range.start + 1}–${range.end}`;
+            const count = document.createElement('span');
+            count.textContent = `${range.end - range.start} words · Tap to study`;
+            button.append(title, span, count);
+            button.addEventListener('click', () => openStudySection(index, range));
+            sectionGrid.append(button);
+        });
+    }
+
+    function openStudySection(sectionIndex, range) {
+        selectedSection = sectionIndex;
+        words = weekWords.slice(range.start, range.end);
+        studyIndex = 0;
+        results = new Map();
+        sectionPicker.classList.remove('active');
+        $('.result-card').classList.remove('active');
+        $('#finalResult').classList.remove('active');
+        hideChecks();
+        checkControl.hidden = true;
+        pageHeader.style.display = 'flex';
+        pageHeader.querySelector('.task p').textContent = `Week ${requestedWeek} · Section ${sectionIndex + 1}`;
+        wordList.classList.add('active');
+        carousel.style.display = 'flex';
+        $('.good_job_counter').textContent = words.length;
+        buildStudyCards();
+    }
+
+    function returnToSectionPicker() {
+        selectedSection = null;
+        words = [];
+        studyIndex = 0;
+        wordList.classList.remove('active');
+        $('.result-card').classList.remove('active');
+        $('#finalResult').classList.remove('active');
+        hideChecks();
+        checkControl.hidden = true;
+        carousel.style.display = 'none';
+        pageHeader.style.display = 'flex';
+        pageHeader.querySelector('.task p').textContent = `Week ${requestedWeek}`;
+        pageHeader.querySelector('.count p').textContent = '';
+        sectionPicker.classList.add('active');
+    }
+
+    function startWriteStage() {
+        hideChecks();
+        stageElements.write.classList.add('active');
+        pageHeader.style.display = 'flex';
+        pageHeader.querySelector('.task p').textContent = `Section ${selectedSection + 1} · Write the English word`;
+        carousel.style.display = 'none';
+        questionWords = shuffle(words);
+        questionIndex = 0;
+        renderWriteQuestion();
+    }
+
+    function renderWriteQuestion() {
+        const item = questionWords[questionIndex];
+        $('#translationPrompt').textContent = translation(item, language) || 'Translation unavailable';
+        $('header .count p').textContent = `${questionIndex + 1}/${questionWords.length}`;
+        createTranslationBoxes(item.word.length);
+        $('#translationFeedback').textContent = `Word ${questionIndex + 1} of ${questionWords.length}`;
+        setCheckButton('Check word');
+        checkButton.dataset.action = 'check-write';
+        $('#translationLetters input').focus();
+    }
+
+    function finishWriteQuestion() {
+        const item = questionWords[questionIndex];
+        const answer = normalizeAnswer(translationBoxValue());
+        const correct = answer === normalizeAnswer(item.word);
+        results.get(item.id).write = correct;
+        $('#translationLetters').querySelectorAll('input').forEach(input => {
+            input.disabled = true;
+            input.classList.add(correct ? 'correct' : 'wrong');
+        });
+        $('#translationFeedback').textContent = correct ? 'Correct!' : 'Incorrect.';
+        playAnswerSound(correct);
+        setCheckButton(questionIndex + 1 === questionWords.length ? 'Start choice quiz' : 'Next word');
+        checkButton.dataset.action = 'advance-write';
+    }
+
+    function startChoiceStage() {
+        hideChecks();
+        stageElements.choose.classList.add('active');
+        pageHeader.querySelector('.task p').textContent = `Section ${selectedSection + 1} · Choose the translation`;
+        questionWords = shuffle(words);
+        questionIndex = 0;
+        renderChoiceQuestion();
+    }
+
+    function renderChoiceQuestion() {
+        const item = questionWords[questionIndex];
+        $('#choicePrompt').textContent = item.word;
+        $('header .count p').textContent = `${questionIndex + 1}/${questionWords.length}`;
+        $('#choiceFeedback').textContent = `Word ${questionIndex + 1} of ${questionWords.length}`;
+        const distractors = shuffle(words.filter(candidate => candidate.id !== item.id)).slice(0, 3);
+        const options = shuffle([item, ...distractors]);
+        const list = $('#choiceOptions');
+        list.replaceChildren();
+        options.forEach(option => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'choice-option';
+            button.textContent = translation(option, language) || 'Translation unavailable';
+            button.addEventListener('click', () => {
+                const correct = option.id === item.id;
+                results.get(item.id).choose = correct;
+                list.querySelectorAll('button').forEach(choice => { choice.disabled = true; });
+                button.classList.add(correct ? 'correct' : 'wrong');
+                $('#choiceFeedback').textContent = correct ? 'Correct!' : 'Incorrect.';
+                playAnswerSound(correct);
+                setCheckButton(questionIndex + 1 === questionWords.length ? 'Start matching' : 'Next word');
+                checkButton.dataset.action = 'advance-choice';
+            });
+            list.append(button);
+        });
+        setCheckButton('Choose an answer', false);
+        delete checkButton.dataset.action;
+    }
+
+    function startMatchingStage() {
+        hideChecks();
+        stageElements.match.classList.add('active');
+        pageHeader.querySelector('.task p').textContent = `Section ${selectedSection + 1} · Match words and translations`;
+        matchingBatches = [];
+        const shuffled = shuffle(words);
+        for (let i = 0; i < shuffled.length; i += 10) matchingBatches.push(shuffled.slice(i, i + 10));
+        matchingBatchIndex = 0;
+        renderMatchingBatch();
+    }
+
+    function renderMatchingBatch() {
+        const batch = matchingBatches[matchingBatchIndex];
+        matchingRemaining = new Set(batch.map(item => item.id));
+        selectedWordId = null;
+        selectedTranslationId = null;
+        matchingCanContinue = false;
+        $('#matchRound').textContent = `Set ${matchingBatchIndex + 1} of ${matchingBatches.length} · ${batch.length} words`;
+        $('header .count p').textContent = `${matchingBatchIndex + 1}/${matchingBatches.length}`;
+        $('#matchFeedback').textContent = 'Select a word, then select its translation.';
+        const wordColumn = $('#matchWords');
+        const translationColumn = $('#matchTranslations');
+        wordColumn.replaceChildren();
+        translationColumn.replaceChildren();
+        const wordOrder = shuffle(batch);
+        const translationOrder = shuffle(batch);
+
+        wordOrder.forEach(item => {
+            const button = document.createElement('button');
+            button.type = 'button'; button.className = 'match-item';
+            button.textContent = item.word; button.dataset.id = item.id; button.dataset.side = 'word';
+            button.addEventListener('click', () => selectMatch(button));
+            wordColumn.append(button);
+        });
+        translationOrder.forEach(item => {
+            const button = document.createElement('button');
+            button.type = 'button'; button.className = 'match-item';
+            button.textContent = translation(item, language) || 'Translation unavailable';
+            button.dataset.id = item.id; button.dataset.side = 'translation';
+            button.addEventListener('click', () => selectMatch(button));
+            translationColumn.append(button);
+        });
+        setCheckButton('Match all pairs', false);
+        delete checkButton.dataset.action;
+    }
+
+    function selectMatch(button) {
+        if (!matchingRemaining.has(Number(button.dataset.id))) return;
+        if (button.dataset.side === 'word') {
+            selectedWordId = Number(button.dataset.id);
+            $('#matchWords').querySelectorAll('.match-item').forEach(item => item.classList.toggle('selected', item === button));
+        } else {
+            selectedTranslationId = Number(button.dataset.id);
+            $('#matchTranslations').querySelectorAll('.match-item').forEach(item => item.classList.toggle('selected', item === button));
+        }
+        if (selectedWordId === null || selectedTranslationId === null) return;
+
+        const wordId = selectedWordId;
+        const translationId = selectedTranslationId;
+        const correct = wordId === translationId;
+        playAnswerSound(correct);
+        results.get(wordId).match = correct;
+        if (!correct) results.get(translationId).match = false;
+        matchingRemaining.delete(wordId);
+        matchingRemaining.delete(translationId);
+        [wordId, translationId].forEach(id => {
+            document.querySelectorAll(`.match-item[data-id="${id}"]`).forEach(item => {
+                item.disabled = true;
+                item.classList.remove('selected');
+                item.classList.add(correct ? 'matched' : 'wrong');
+            });
+        });
+        $('#matchFeedback').textContent = correct ? 'Matched!' : 'That pair was incorrect; both words count as missed.';
+        selectedWordId = null;
+        selectedTranslationId = null;
+        if (matchingRemaining.size === 0) {
+            matchingCanContinue = true;
+            setCheckButton(matchingBatchIndex + 1 === matchingBatches.length ? 'See results' : 'Next set');
+            checkButton.dataset.action = 'advance-match';
+        }
+    }
+
+    function showResults() {
+        hideChecks();
+        checkControl.hidden = true;
+        carousel.style.display = 'none';
+        pageHeader.style.display = 'none';
+        $('.result-card').classList.remove('active');
+        $('#finalResult').classList.add('active');
+        $('#finalResult h2').textContent = `Week ${requestedWeek} · Section ${selectedSection + 1} results`;
+        const successful = words.filter(item => {
+            const result = results.get(item.id);
+            return result.write && result.choose && result.match;
+        });
+        $('#resultSummary').textContent = `${successful.length} of ${words.length} words correct in all three check types.`;
+        const list = $('#resultList');
+        list.replaceChildren();
+        words.forEach(item => {
+            const result = results.get(item.id);
+            const passed = result.write && result.choose && result.match;
+            const row = document.createElement('li');
+            row.textContent = `${passed ? '✓' : '✗'} ${item.word} — write: ${result.write ? 'correct' : 'missed'}, choose: ${result.choose ? 'correct' : 'missed'}, match: ${result.match ? 'correct' : 'missed'}`;
+            list.append(row);
+        });
+    }
+
+    function advanceCheck() {
+        const action = checkButton.dataset.action;
+        if (action === 'check-write') {
+            if (!translationBoxValue().trim()) {
+                $('#translationFeedback').textContent = 'Type a translation before checking.';
+                return;
+            }
+            finishWriteQuestion();
+            return;
+        }
+        if (action === 'advance-write') {
+            questionIndex++;
+            if (questionIndex < questionWords.length) renderWriteQuestion();
+            else startChoiceStage();
+            return;
+        }
+        if (action === 'advance-choice') {
+            questionIndex++;
+            if (questionIndex < questionWords.length) renderChoiceQuestion();
+            else startMatchingStage();
+            return;
+        }
+        if (action === 'advance-match' && matchingCanContinue) {
+            matchingBatchIndex++;
+            if (matchingBatchIndex < matchingBatches.length) renderMatchingBatch();
+            else showResults();
+        }
+    }
+
+    checkButton.addEventListener('click', advanceCheck);
+    $('#translationLetters').addEventListener('keydown', event => {
+        if (event.key === 'Enter') {
+            event.preventDefault();
+            advanceCheck();
+        }
+    });
+    $('.carousel .left button').addEventListener('click', () => moveStudy(-1));
+    $('.carousel .right button').addEventListener('click', () => moveStudy(1));
+    document.addEventListener('keydown', event => {
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        if (event.target instanceof Element && event.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+        if (!wordList.classList.contains('active') || selectedSection === null) return;
+        event.preventDefault();
+        moveStudy(event.key === 'ArrowRight' ? 1 : -1);
+    });
+    $('.result-card .actions .start').addEventListener('click', () => {
+        $('.result-card').classList.remove('active');
+        results = new Map(words.map(item => [item.id, { write: false, choose: false, match: false }]));
+        startWriteStage();
+    });
+    const restartStudy = () => {
+        $('#finalResult').classList.remove('active');
+        $('.result-card').classList.remove('active');
+        hideChecks();
+        checkControl.hidden = true;
+        studyIndex = 0;
+        wordList.classList.add('active');
+        carousel.style.display = 'flex';
+        pageHeader.style.display = 'flex';
+        pageHeader.querySelector('.task p').textContent = `Week ${requestedWeek} · Section ${selectedSection + 1}`;
+        updateStudyProgress();
+    };
+    $('.result-card .actions .again').addEventListener('click', restartStudy);
+    $('#finalResult .actions .again').addEventListener('click', restartStudy);
+    $('.back').addEventListener('click', () => {
+        if (selectedSection !== null) returnToSectionPicker();
+        else location.href = 'index.html';
+    });
+
+    try {
+        const weeks = await loadSections();
+        const week = weeks.find(item => item.number === requestedWeek);
+        if (!week) throw new Error(`Week ${requestedWeek} was not found.`);
+        weekWords = week.words;
+        words = [];
+        language = getLang();
+        pageHeader.querySelector('.task p').textContent = `Week ${week.number}`;
+        $('#finalResult h2').textContent = `Week ${week.number} results`;
+        pageHeader.querySelector('.count p').textContent = '';
+        carousel.style.display = 'none';
+        wordList.classList.remove('active');
+        renderSectionPicker();
+    } catch (error) {
+        pageHeader.querySelector('.task p').textContent = 'Could not load words';
+        sectionPicker.classList.remove('active');
+        wordList.classList.remove('active');
+        wordList.innerHTML = error.message.includes('Week')
+            ? error.message : loadErrorMarkup();
+        wordList.classList.add('active');
+        console.error(error);
+    }
+</script>
+</body>
+</html>

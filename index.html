@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocabulary · Weeks</title>
+    <link rel="stylesheet" href="theme.css">
+    <style>
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 16px clamp(16px, 4vw, 40px);
+            background: rgba(15, 17, 23, 0.78);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(14px);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .brand-mark {
+            display: grid;
+            place-items: center;
+            width: 42px;
+            height: 42px;
+            flex: none;
+            border-radius: 13px;
+            background: linear-gradient(145deg, var(--accent), #ffb300);
+            color: #17191f;
+            font-weight: 800;
+            font-size: 17px;
+            letter-spacing: -0.04em;
+            box-shadow: 0 10px 24px -12px rgba(255, 207, 0, 0.8);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            min-width: 0;
+        }
+
+        .brand-text strong {
+            font-size: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-text small {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .home {
+            width: min(1120px, 100%);
+            margin: 0 auto;
+            padding: clamp(28px, 5vw, 56px) clamp(16px, 4vw, 40px) 72px;
+        }
+
+        .hero {
+            margin-bottom: clamp(28px, 4vw, 44px);
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 13px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .pill::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 12px var(--accent);
+        }
+
+        .hero h1 {
+            margin: 18px 0 12px;
+            max-width: 17ch;
+            font-size: clamp(32px, 5.4vw, 56px);
+            line-height: 1.04;
+            letter-spacing: -0.035em;
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--accent);
+        }
+
+        .hero p {
+            margin: 0;
+            max-width: 60ch;
+            color: var(--muted);
+            font-size: clamp(15px, 1.7vw, 17px);
+            line-height: 1.6;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px 22px;
+            margin-top: 24px;
+        }
+
+        .hero-meta .stat {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 7px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .hero-meta .stat strong {
+            color: var(--text);
+            font-size: 20px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .divider {
+            width: 1px;
+            height: 22px;
+            background: var(--line);
+        }
+
+        .lang-note {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--muted);
+            font-size: 13.5px;
+        }
+
+        .lang-note strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+            gap: 16px;
+        }
+
+        .section-card {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            overflow: hidden;
+            padding: 22px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background:
+                radial-gradient(220px 160px at 100% 0%, hsl(var(--h) 85% 60% / 0.14), transparent 70%),
+                linear-gradient(180deg, var(--surface), var(--bg-soft));
+            box-shadow: var(--shadow);
+            animation: rise 0.45s var(--ease) both;
+            animation-delay: var(--delay, 0ms);
+            transition: transform 0.22s var(--ease), border-color 0.22s var(--ease);
+        }
+
+        .section-card:hover {
+            transform: translateY(-4px);
+            border-color: hsl(var(--h) 70% 60% / 0.55);
+        }
+
+        .section-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .section-num {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            color: hsl(var(--h) 80% 72%);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .word-count {
+            padding: 4px 9px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            color: var(--muted);
+            font-size: 11.5px;
+            font-weight: 600;
+        }
+
+        .section-card h2 {
+            margin: 2px 0 0;
+            font-size: 21px;
+            letter-spacing: -0.02em;
+        }
+
+        .preview {
+            margin: 0;
+            min-height: 2.6em;
+            color: var(--muted);
+            font-size: 13.5px;
+            line-height: 1.45;
+        }
+
+        .open {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+            color: var(--accent);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .open span {
+            transition: transform 0.22s var(--ease);
+        }
+
+        .section-card:hover .open span {
+            transform: translateX(4px);
+        }
+
+        .load-error {
+            padding: 18px 20px;
+            border: 1px solid rgba(255, 95, 109, 0.4);
+            border-radius: var(--radius-sm);
+            background: var(--red-soft);
+            color: #ffd7db;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .load-error code {
+            padding: 2px 6px;
+            border-radius: 5px;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .site-footer {
+            padding: 0 20px 34px;
+            color: #707a90;
+            font-size: 12.5px;
+            text-align: center;
+        }
+
+        @keyframes rise {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .site-header {
+                padding: 12px 16px;
+            }
+
+            .brand-text small {
+                display: none;
+            }
+
+            .brand-mark {
+                width: 38px;
+                height: 38px;
+            }
+
+            .hidden-mobile {
+                display: none;
+            }
+
+            .divider {
+                display: none;
+            }
+
+            .hero-meta {
+                gap: 14px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">Aa</span>
+        <span class="brand-text">
+            <strong>Vocabulary</strong>
+            <small>Learn 25 words · prove you know them</small>
+        </span>
+    </a>
+
+    <div class="lang-switch" role="group" aria-label="Translation language">
+        <button type="button" class="lang-btn" data-lang="uz" aria-pressed="true">
+            <span class="flag flag-uz" aria-hidden="true"></span>
+            O'zbekcha
+        </button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">
+            <span class="flag flag-ru" aria-hidden="true"></span>
+            Русский
+        </button>
+    </div>
+</header>
+
+<main class="home">
+    <section class="hero">
+        <span class="pill">Vocabulary trainer</span>
+        <h1>Make 25 words <em>yours</em>, one week at a time.</h1>
+        <p>
+            Each week is split into three smaller sections of 10, 10 and 5 words. Study a
+            section, then test yourself by writing translations, choosing meanings and matching words.
+        </p>
+        <div class="hero-meta">
+            <span class="stat"><strong id="statSections">16</strong> weeks</span>
+            <span class="divider" aria-hidden="true"></span>
+            <span class="stat"><strong id="statWords">400</strong> words</span>
+            <span class="divider hidden-mobile" aria-hidden="true"></span>
+            <span class="lang-note">
+                <span class="flag" id="langFlag" aria-hidden="true"></span>
+                Translations in <strong id="langLabel">O'zbekcha</strong>
+            </span>
+        </div>
+    </section>
+
+    <div class="section-grid" id="sectionGrid" aria-label="Vocabulary weeks"></div>
+    <p class="load-error" id="loadError" hidden></p>
+</main>
+
+<footer class="site-footer">
+    Word list from <code>vocab.json</code>
+</footer>
+
+<script type="module">
+    import { loadSections, getLang, setLang, langName, loadErrorMarkup } from './vocab-loader.js';
+
+    const grid = document.getElementById('sectionGrid');
+    const errorBox = document.getElementById('loadError');
+    const statSections = document.getElementById('statSections');
+    const statWords = document.getElementById('statWords');
+    const langLabel = document.getElementById('langLabel');
+    const langFlag = document.getElementById('langFlag');
+    const langButtons = document.querySelectorAll('.lang-btn');
+
+    function syncLang() {
+        const lang = getLang();
+        langLabel.textContent = langName(lang);
+        if (langFlag) langFlag.className = `flag flag-${lang}`;
+        langButtons.forEach(button => {
+            button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
+        });
+    }
+
+    langButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            setLang(button.dataset.lang);
+            syncLang();
+        });
+    });
+    syncLang();
+
+    function escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, char => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+        })[char]);
+    }
+
+    try {
+        const sections = await loadSections();
+        const totalWords = sections.reduce((sum, section) => sum + section.words.length, 0);
+
+        statSections.textContent = sections.length;
+        statWords.textContent = totalWords;
+
+        grid.innerHTML = sections.map((section, index) => {
+            const preview = section.words
+                .slice(0, 3)
+                .map(item => escapeHtml(item.word))
+                .join(' · ');
+            return `
+                <a class="section-card"
+                   href="vocab.html?week=${section.number}"
+                   style="--h:${(index * 47) % 360}; --delay:${Math.min(index, 12) * 35}ms">
+                    <span class="section-meta">
+                        <span class="section-num">WEEK ${String(section.number).padStart(2, '0')}</span>
+                        <span class="word-count">${section.words.length} words</span>
+                    </span>
+                    <h2>Week ${section.number}</h2>
+                    <p class="preview">${preview}</p>
+                    <span class="open">Study<span aria-hidden="true">→</span></span>
+                </a>
+            `;
+        }).join('');
+    } catch (error) {
+        console.error(error);
+        errorBox.innerHTML = loadErrorMarkup();
+        errorBox.hidden = false;
+    }
+</script>
+</body>
+</html>
