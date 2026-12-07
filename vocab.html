@@ -351,14 +351,31 @@
         font-size: 20px;
         color: white;
         outline: none;
-        transition: background cubic-bezier(.25,0,.3,1);
-        transition-duration: .1s;
+        transition: transform .16s cubic-bezier(.2,.7,.3,1), background-color .16s ease,
+            border-color .16s ease, box-shadow .16s ease;
     }
 
     .letter-input:focus {
         border: 1px solid #ffcf00;
         background-color: #ffcf00;
         color: #141416;
+        transform: translateY(-2px) scale(1.04);
+        box-shadow: 0 5px 14px #ffcf0040;
+    }
+
+    .letter-input.typed {
+        animation: letter-pop .18s ease-out;
+    }
+
+    @keyframes letter-pop {
+        0% { transform: scale(.92); }
+        65% { transform: scale(1.08); }
+        100% { transform: scale(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .letter-input { transition: none; }
+        .letter-input.typed { animation: none; }
     }
 
     .letter-input.correct {
@@ -707,7 +724,7 @@
     }
 
     function playWordAudio(item) {
-        if (requestedWeek > 5 || !item) return;
+        if (!item) return;
         const audioPath = `audio/tts/${item.id}.mp3`;
         let fallbackStarted = false;
         const fallback = () => {
@@ -757,6 +774,7 @@
             input.className = 'letter-input';
             input.setAttribute('aria-label', 'English word character');
             input.addEventListener('input', () => {
+                animateLetter(input);
                 input.classList.toggle('space', input.value === ' ');
                 if (input.value && input.nextElementSibling) input.nextElementSibling.focus();
             });
@@ -776,6 +794,7 @@
                 for (const character of pasted) {
                     if (!target) break;
                     target.value = character;
+                    animateLetter(target);
                     target.classList.toggle('space', character === ' ');
                     target = target.nextElementSibling;
                 }
@@ -783,6 +802,11 @@
             });
             container.append(input);
         }
+    }
+
+    function animateLetter(input) {
+        input.classList.remove('typed');
+        requestAnimationFrame(() => input.classList.add('typed'));
     }
 
     function translationBoxValue() {
@@ -804,16 +828,14 @@
             const wordText = document.createElement('p');
             wordText.textContent = item.word;
             wordBlock.append(wordText);
-            if (requestedWeek <= 5) {
-                const speakButton = document.createElement('button');
-                speakButton.type = 'button';
-                speakButton.className = 'speak-word';
-                speakButton.innerHTML = '<ion-icon name="volume-high-outline" aria-hidden="true"></ion-icon>';
-                speakButton.setAttribute('aria-label', `Listen to ${item.word}`);
-                speakButton.title = `Listen to ${item.word}`;
-                speakButton.addEventListener('click', () => playWordAudio(item));
-                wordBlock.append(speakButton);
-            }
+            const speakButton = document.createElement('button');
+            speakButton.type = 'button';
+            speakButton.className = 'speak-word';
+            speakButton.innerHTML = '<ion-icon name="volume-high-outline" aria-hidden="true"></ion-icon>';
+            speakButton.setAttribute('aria-label', `Listen to ${item.word}`);
+            speakButton.title = `Listen to ${item.word}`;
+            speakButton.addEventListener('click', () => playWordAudio(item));
+            wordBlock.append(speakButton);
 
             const translationBlock = document.createElement('div');
             translationBlock.className = 'translations';
@@ -844,7 +866,7 @@
         previous.classList.toggle('active', studyIndex > 0);
         next.disabled = false;
         next.classList.add('active');
-        if (requestedWeek <= 5) playWordAudio(words[studyIndex]);
+        playWordAudio(words[studyIndex]);
     }
 
     function finishStudy() {
@@ -902,7 +924,7 @@
 
     function openStudySection(sectionIndex, range) {
         selectedSection = sectionIndex;
-        words = weekWords.slice(range.start, range.end);
+        words = shuffle(weekWords.slice(range.start, range.end));
         studyIndex = 0;
         results = new Map();
         sectionPicker.classList.remove('active');
@@ -1161,6 +1183,35 @@
         if (!wordList.classList.contains('active') || selectedSection === null) return;
         event.preventDefault();
         moveStudy(event.key === 'ArrowRight' ? 1 : -1);
+    });
+    document.addEventListener('keydown', event => {
+        if (event.key !== 'Enter' || event.repeat || event.defaultPrevented) return;
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        const target = event.target instanceof Element ? event.target : null;
+        if (target?.closest('input, textarea, select, a, [contenteditable="true"]')) return;
+        const focusedButton = target?.closest('button');
+        const answeredOption = focusedButton?.matches('.choice-option:disabled, .match-item:disabled');
+        if (focusedButton && !answeredOption) return;
+
+        if (wordList.classList.contains('active') && selectedSection !== null) {
+            event.preventDefault();
+            moveStudy(1);
+            return;
+        }
+        if ($('.result-card').classList.contains('active')) {
+            event.preventDefault();
+            $('.result-card .actions .start').click();
+            return;
+        }
+        if ($('#finalResult').classList.contains('active')) {
+            event.preventDefault();
+            $('#finalResult .actions .again').click();
+            return;
+        }
+        if (!checkControl.hidden && !checkButton.disabled && checkButton.dataset.action) {
+            event.preventDefault();
+            checkButton.click();
+        }
     });
     $('.result-card .actions .start').addEventListener('click', () => {
         $('.result-card').classList.remove('active');

@@ -1,4 +1,4 @@
-"""Generate static Google Translate TTS audio for Weeks 1–5.
+"""Generate static Google Translate TTS audio for all vocabulary words.
 
 Run once before deploying the static site:
     python3 -m pip install -r requirements-tts.txt
@@ -17,7 +17,6 @@ from gtts import gTTS
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT_DIR = ROOT / "audio" / "tts"
-MAX_WORDS = 5 * 25
 
 
 def main():
@@ -30,7 +29,7 @@ def main():
         for word in (data[key] if isinstance(data[key], list) else [])
         if isinstance(word, dict) and word.get("word")
     ]
-    words = all_words[:MAX_WORDS]
+    words = all_words
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     for index, item in enumerate(words, start=1):
