@@ -655,7 +655,10 @@
         <h2>Week results</h2>
         <p id="resultSummary"></p>
         <ul class="final-results" id="resultList"></ul>
-        <div class="actions"><button class="again" type="button">Study again</button></div>
+        <div class="actions">
+            <button class="again" type="button">Study again</button>
+            <button class="again" id="backToSections" type="button">Back to sections</button>
+        </div>
     </div>
 
 
@@ -1232,6 +1235,7 @@
     };
     $('.result-card .actions .again').addEventListener('click', restartStudy);
     $('#finalResult .actions .again').addEventListener('click', restartStudy);
+    $('#backToSections').addEventListener('click', returnToSectionPicker);
     $('.back').addEventListener('click', () => {
         if (selectedSection !== null) returnToSectionPicker();
         else location.href = 'index.html';

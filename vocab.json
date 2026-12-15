@@ -4,232 +4,232 @@
       "num": 1,
       "word": "erratic",
       "def": "unpredictable, inconsistent, irregular",
-      "UZ": "tartibsiz, beqaror, o'zgaruvchan",
-      "RU": "беспорядочный, непредсказуемый, неровный"
+      "UZ": "o'zgaruvchan",
+      "RU": "непредсказуемый"
     },
     {
       "num": 2,
       "word": "secluded",
       "def": "hard to reach, hidden away",
-      "UZ": "yolg'iz, chetda, yashirin joyda",
-      "RU": "уединённый, отдалённый, скрытый"
+      "UZ": "chekka joyda",
+      "RU": "уединённый"
     },
     {
       "num": 3,
       "word": "fluctuate",
       "def": "to rise and fall irregularly",
-      "UZ": "tebranmoq, o'zgarib turmoq",
-      "RU": "колебаться, меняться нерегулярно"
+      "UZ": "tebranmoq",
+      "RU": "колебаться"
     },
     {
       "num": 4,
       "word": "exalt",
       "def": "to praise, to worship",
-      "UZ": "ulug'lamoq, maqtamoq, sharaflamoq",
-      "RU": "возвеличивать, восхвалять, превозносить"
+      "UZ": "ulug'lamoq",
+      "RU": "возвеличивать"
     },
     {
       "num": 5,
       "word": "admonish",
       "def": "to warn or scold someone",
-      "UZ": "tanbeh berish, ogohlantirmoq, tanqid qilmoq",
-      "RU": "увещевать, журить, предостерегать"
+      "UZ": "koyimoq; ogohlantirmoq",
+      "RU": "увещевать"
     },
     {
       "num": 6,
       "word": "abrupt",
       "def": "sudden, unexpected, without warning",
-      "UZ": "to'satdan, keskin, kutilmagan",
-      "RU": "внезапный, резкий, неожиданный"
+      "UZ": "to'satdan",
+      "RU": "внезапный"
     },
     {
       "num": 7,
       "word": "content",
       "def": "satisfied",
-      "UZ": "qoniqarli, mamnun, rozi",
-      "RU": "довольный, удовлетворённый"
+      "UZ": "xursand; kontent",
+      "RU": "довольный"
     },
     {
       "num": 8,
       "word": "eccentric",
       "def": "uncommon, strange",
-      "UZ": "g'alati, o'ziga xos, noodatiy",
-      "RU": "эксцентричный, странный, своеобразный"
+      "UZ": "g'alati; noodatiy",
+      "RU": "эксцентричный"
     },
     {
       "num": 9,
       "word": "mired",
       "def": "stuck in mud",
-      "UZ": "botqoqqa botgan, qiyinchilikka duchor",
-      "RU": "увязший, погрязший (в проблемах)"
+      "UZ": "botqoqqa botgan",
+      "RU": "увязший"
     },
     {
       "num": 10,
       "word": "colloquial",
       "def": "used in casual conversation",
-      "UZ": "so'zlashuv, oddiy gapirish uslubi",
-      "RU": "разговорный, просторечный"
+      "UZ": "gaplashuvda ishlatiladigan",
+      "RU": "разговорный"
     },
     {
       "num": 11,
       "word": "reconcile",
       "def": "settle one’s differences, make compatible, bring back to peace",
-      "UZ": "yarashtirmoq, kelishmovchilikni bartaraf etmoq",
-      "RU": "примирять, согласовывать, улаживать"
+      "UZ": "yarashtirmoq",
+      "RU": "примирять"
     },
     {
       "num": 12,
       "word": "alienate",
       "def": "to cause someone to feel isolated or lonely",
-      "UZ": "uzoqlashtirmoq, begonalashtirmoq",
-      "RU": "отчуждать, отдалять, отталкивать"
+      "UZ": "uzoqlashtirmoq",
+      "RU": "отчуждать"
     },
     {
       "num": 13,
       "word": "distinguish",
       "def": "to tell the difference between",
-      "UZ": "farqlamoq, ajratib olmoq",
-      "RU": "различать, отличать"
+      "UZ": "farqlamoq",
+      "RU": "различать"
     },
     {
       "num": 14,
       "word": "adequate",
       "def": "sufficient, enough, acceptable",
-      "UZ": "yetarli, munosib, qabul qilinadigan",
-      "RU": "адекватный, достаточный, подходящий"
+      "UZ": "yetarli",
+      "RU": "адекватный"
     },
     {
       "num": 15,
       "word": "contend",
       "def": "1) to deal with someone or something 2) to claim or state a belief confidently",
-      "UZ": "kurashmoq; ishonch bilan da'vo qilmoq",
-      "RU": "бороться; утверждать, заявлять"
+      "UZ": "kurashmoq; qat'iy turib da'vo qilmoq",
+      "RU": "бороться; утверждать"
     },
     {
       "num": 16,
       "word": "skeptical",
       "def": "having doubts",
-      "UZ": "shubhali, ishonchsiz, shubha bilan qarovchi",
-      "RU": "скептический, сомневающийся"
+      "UZ": "ishonchsiz; shubhali",
+      "RU": "сомневающийся"
     },
     {
       "num": 17,
       "word": "enfranchise",
       "def": "to give the right to vote",
-      "UZ": "ovoz berish huquqini berish",
+      "UZ": "ovoz berish huquqini bermoq",
       "RU": "предоставлять избирательное право"
     },
     {
       "num": 18,
       "word": "sophisticated",
       "def": "1) having a lot of worldly experience and knowledge 2) complicated",
-      "UZ": "murakkab; tajribali, madaniyatli",
-      "RU": "сложный; утончённый, искушённый"
+      "UZ": "murakkab; tajribali va bilimdon",
+      "RU": "сложный; утончённый"
     },
     {
       "num": 19,
       "word": "radical",
       "def": "1) thorough, complete, extensive 2) fundamental, essential 3) revolutionary, extreme",
-      "UZ": "tubdan, radikal, asosiy",
-      "RU": "радикальный, коренной, крайний"
+      "UZ": "tubdan; juda keskin",
+      "RU": "радикальный; коренной"
     },
     {
       "num": 20,
       "word": "formulate",
       "def": "to create or think up",
-      "UZ": "shakllantirmoq, ifodalamoq, tuzmoq",
-      "RU": "формулировать, разрабатывать"
+      "UZ": "o'ylab topmoq",
+      "RU": "формулировать"
     },
     {
       "num": 21,
       "word": "attest",
       "def": "to confirm or verify",
-      "UZ": "tasdiqlamoq, guvohlik berish",
-      "RU": "свидетельствовать, подтверждать"
+      "UZ": "tasdiqlamoq",
+      "RU": "подтверждать"
     },
     {
       "num": 22,
       "word": "vexing",
       "def": "annoying, irritating",
-      "UZ": "asabiylashtiruvchi, bezovta qiluvchi",
-      "RU": "раздражающий, досадный"
+      "UZ": "jahlni chiqaradigan",
+      "RU": "раздражающий"
     },
     {
       "num": 23,
       "word": "unassuming",
       "def": "humble, low-key",
-      "UZ": "kamtar, oddiy, o'zini ko'rsatmaydigan",
-      "RU": "скромный, непритязательный"
+      "UZ": "kamtar",
+      "RU": "скромный"
     },
     {
       "num": 24,
       "word": "coerce",
       "def": "to pressure or force someone to do something",
-      "UZ": "majbur qilmoq, zo'rlamoq",
-      "RU": "принуждать, заставлять силой"
+      "UZ": "majburlamoq",
+      "RU": "принуждать"
     },
     {
       "num": 25,
       "word": "adept",
       "def": "very skilled at something",
-      "UZ": "mohir, usta, qobiliyatli",
-      "RU": "искусный, умелый, мастер"
+      "UZ": "usta; mohir",
+      "RU": "искусный"
     },
     {
       "num": 26,
       "word": "eloquent",
       "def": "fluent or persuasive in speaking or writing",
-      "UZ": "notiq, ta'sirli va ravon so'zlovchi",
-      "RU": "красноречивый, выразительный"
+      "UZ": "chiroyli gapiradigan",
+      "RU": "красноречивый"
     },
     {
       "num": 27,
       "word": "austere",
       "def": "plain and without decoration, comforts, or anything extra",
-      "UZ": "soddа, qattiq, bezaksiz, qattiqqo'l",
-      "RU": "суровый, аскетичный, строгий"
+      "UZ": "oddiy; qattiqqo'l",
+      "RU": "строгий; аскетичный"
     },
     {
       "num": 28,
       "word": "dread",
       "def": "to fear, be afraid of",
-      "UZ": "qo'rqmoq, vahima qilmoq",
-      "RU": "бояться, ужасаться, страшиться"
+      "UZ": "qo'rqmoq",
+      "RU": "бояться"
     },
     {
       "num": 29,
       "word": "inevitable",
       "def": "unavoidable",
-      "UZ": "muqarrar, chetlab bo'lmaydigan",
-      "RU": "неизбежный, неотвратимый"
+      "UZ": "muqarrar; chetlab bo'lmaydigan",
+      "RU": "неизбежный"
     },
     {
       "num": 30,
       "word": "to stress",
       "def": "to emphasize",
-      "UZ": "ta'kidlamoq, urg'u berish",
-      "RU": "подчёркивать, акцентировать"
+      "UZ": "ta'kidlamoq",
+      "RU": "подчёркивать"
     },
     {
       "num": 31,
       "word": "spawn",
       "def": "to produce, generate, or create",
-      "UZ": "tug'moq, yaratmoq, keltirib chiqarmoq",
-      "RU": "порождать, производить, создавать"
+      "UZ": "yuzaga keltirmoq",
+      "RU": "порождать"
     },
     {
       "num": 32,
       "word": "renounce",
       "def": "to give up, deny, or surrender something",
-      "UZ": "voz kechmoq, rad etmoq, voz kechish",
-      "RU": "отрекаться, отказываться, отречься"
+      "UZ": "voz kechmoq",
+      "RU": "отрекаться"
     },
     {
       "num": 33,
       "word": "unprecedented",
       "def": "never done or known before",
-      "UZ": "misli ko'rilmagan, oldin bo'lmagan",
-      "RU": "беспрецедентный, небывалый"
+      "UZ": "ilgari hech bo'lmagan",
+      "RU": "беспрецедентный"
     }
   ],
   "2": [
@@ -237,232 +237,232 @@
       "num": 34,
       "word": "broach",
       "def": "to bring up a difficulty subject for discussion",
-      "UZ": "qiyin mavzuni ochmoq, gapirib qo'ymoq",
-      "RU": "затрагивать (тему), поднимать вопрос"
+      "UZ": "og'ir mavzuda gap boshlamoq",
+      "RU": "затрагивать (тему)"
     },
     {
       "num": 35,
       "word": "proxy",
       "def": "a person authorized to act on behalf of another; substitute",
-      "UZ": "vakil, o'rinbosar, ishonchli shaxs",
-      "RU": "доверенное лицо, заместитель, прокси"
+      "UZ": "vakil",
+      "RU": "доверенное лицо"
     },
     {
       "num": 36,
       "word": "detrimental",
       "def": "harmful, damaging",
-      "UZ": "zararli, zarar yetkazuvchi",
-      "RU": "вредный, пагубный"
+      "UZ": "zararli",
+      "RU": "вредный"
     },
     {
       "num": 37,
       "word": "secular",
       "def": "having no religious or spiritual basis",
-      "UZ": "diniy bo'lmagan, dunyoviy",
-      "RU": "светский, мирской"
+      "UZ": "dunyoviy",
+      "RU": "светский"
     },
     {
       "num": 38,
       "word": "innovative",
       "def": "new and different",
-      "UZ": "innovatsion, yangicha, ijodiy",
-      "RU": "инновационный, новаторский"
+      "UZ": "inovatsion",
+      "RU": "инновационный"
     },
     {
       "num": 39,
       "word": "tangible",
       "def": "real and able to be shown or touched",
-      "UZ": "sezarli, aniq, ushlab ko'rish mumkin",
-      "RU": "осязаемый, материальный, реальный"
+      "UZ": "ushlab ko'rsa bo'ladigan; aniq",
+      "RU": "осязаемый"
     },
     {
       "num": 40,
       "word": "disseminate",
       "def": "to spread widely (particularly information)",
-      "UZ": "tarqatmoq, keng tarqatmoq (ma'lumot)",
-      "RU": "распространять, разносить"
+      "UZ": "keng tarqatmoq",
+      "RU": "распространять"
     },
     {
       "num": 41,
-      "word": "delegate (verb)",
+      "word": "delegate",
       "def": "to assign a task to another person",
-      "UZ": "topshirmoq, vakolat berish",
-      "RU": "делегировать, поручать"
+      "UZ": "vazifani boshqaga topshirmoq",
+      "RU": "делегировать"
     },
     {
       "num": 42,
       "word": "apparent",
       "def": "clearly visible or understood; obvious",
-      "UZ": "aniq, ko'rinib turgan, ravshan",
-      "RU": "очевидный, явный, кажущийся"
+      "UZ": "aniq; ko'rinib turgan",
+      "RU": "очевидный; кажущийся"
     },
     {
       "num": 43,
       "word": "postulate",
       "def": "to suggest or propose something",
-      "UZ": "taklif qilmoq, faraz qilmoq",
-      "RU": "постулировать, предполагать"
+      "UZ": "faraz qilmoq",
+      "RU": "предполагать"
     },
     {
       "num": 44,
       "word": "speculate",
       "def": "to guess, to form a theory without firm evidence",
-      "UZ": "taxmin qilmoq, faraz qilmoq",
-      "RU": "спекулировать, предполагать"
+      "UZ": "dalilsiz taxmin qilmoq",
+      "RU": "предполагать; спекулировать"
     },
     {
       "num": 45,
       "word": "bazaar",
       "def": "a market selling a large variety of goods",
-      "UZ": "bozor, savdo joyi",
-      "RU": "базар, рынок"
+      "UZ": "bozor",
+      "RU": "базар"
     },
     {
       "num": 46,
       "word": "sporadic",
       "def": "scattered, irregular, unpredictable",
-      "UZ": "tarqoq, tartibsiz, vaqti-vaqti bilan",
-      "RU": "спорадический, редкий, нерегулярный"
+      "UZ": "ora-sira bo'ladigan",
+      "RU": "нерегулярный"
     },
     {
       "num": 47,
       "word": "suffrage",
       "def": "the right to vote",
       "UZ": "ovoz berish huquqi",
-      "RU": "избирательное право, право голоса"
+      "RU": "избирательное право"
     },
     {
       "num": 48,
       "word": "incredulous",
       "def": "unwilling or unable to believe something",
-      "UZ": "ishonmaydigan, shubha bilan qarovchi",
-      "RU": "недоверчивый, скептический"
+      "UZ": "ishongisi kelmaydigan",
+      "RU": "недоверчивый"
     },
     {
       "num": 49,
       "word": "idealistic",
       "def": "unrealistically aiming for perfection",
-      "UZ": "idealistik, idealga intiluvchi",
+      "UZ": "hayotdan mukammallik kutadigan",
       "RU": "идеалистический"
     },
     {
       "num": 50,
       "word": "conflate",
       "def": "to mix or combine into one (typically ideas)",
-      "UZ": "birlashtirmoq, aralashtirmoq (g'oyalar)",
-      "RU": "объединять, смешивать (идеи)"
+      "UZ": "aralashtirib yubormoq",
+      "RU": "объединять"
     },
     {
       "num": 51,
       "word": "paucity",
       "def": "poverty, scarcity",
-      "UZ": "kamchilik, tanqislik",
-      "RU": "недостаток, скудость"
+      "UZ": "kamlik",
+      "RU": "недостаток"
     },
     {
       "num": 52,
       "word": "ephemeral",
       "def": "temporary, short-lived",
-      "UZ": "vaqtinchalik, o'tkinchi",
-      "RU": "эфемерный, мимолётный"
+      "UZ": "tez o'tib ketadigan",
+      "RU": "эфемерный"
     },
     {
       "num": 53,
       "word": "prompt",
       "def": "to cause (someone) to take a course of action",
-      "UZ": "rag'batlantirmoq, undamoq",
-      "RU": "побуждать, вызывать"
+      "UZ": "turtki bermoq",
+      "RU": "побуждать"
     },
     {
       "num": 54,
       "word": "reverence",
       "def": "deep respect for someone or something",
-      "UZ": "chuqur hurmat, ehtirom",
-      "RU": "благоговение, глубокое уважение"
+      "UZ": "chuqur hurmat",
+      "RU": "глубокое уважение"
     },
     {
       "num": 55,
       "word": "disparity",
       "def": "a great difference",
-      "UZ": "katta farq, tengsizlik",
-      "RU": "несоответствие, разрыв, неравенство"
+      "UZ": "katta farq",
+      "RU": "существенная разница"
     },
     {
       "num": 56,
       "word": "dispassionate",
       "def": "not influenced by strong emotion, fair-minded",
-      "UZ": "xolis, his-tuyg'usiz, adolatli",
-      "RU": "беспристрастный, спокойный"
+      "UZ": "xolis; hissiyotga berilmaydigan",
+      "RU": "беспристрастный"
     },
     {
       "num": 57,
       "word": "phenomenon",
       "def": "a noteworthy occurrence or situation",
-      "UZ": "hodisa, fenomen",
-      "RU": "феномен, явление"
+      "UZ": "hodisa",
+      "RU": "явление"
     },
     {
       "num": 58,
       "word": "boast",
       "def": "to brag, to show off",
-      "UZ": "maqtanish, o'zini ko'rsatish",
-      "RU": "хвастаться, хвалиться"
+      "UZ": "maqtanmoq",
+      "RU": "хвастаться"
     },
     {
       "num": 59,
       "word": "irksome",
       "def": "irritating, annoying",
-      "UZ": "zerikarli, asabiylashtiruvchi",
-      "RU": "раздражающий, надоедливый"
+      "UZ": "asabga tegadigan",
+      "RU": "раздражающий"
     },
     {
       "num": 60,
       "word": "allude",
       "def": "to suggest or call attention to indirectly, to make a reference to something",
-      "UZ": "ishora qilmoq, bilvosita eslatmoq",
-      "RU": "намекать, ссылаться"
+      "UZ": "ishora qilmoq",
+      "RU": "намекать"
     },
     {
       "num": 61,
       "word": "omnipotence",
       "def": "having unlimited or great power",
-      "UZ": "cheksiz qudrat, hamma narsaga qodirlik",
+      "UZ": "cheksiz qudrat",
       "RU": "всемогущество"
     },
     {
       "num": 62,
       "word": "provoke",
       "def": "to cause a reaction or emotion (usually anger); to trigger",
-      "UZ": "chag'irtmoq, g'azablantirmoq",
-      "RU": "провоцировать, вызывать"
+      "UZ": "qo'zg'atmoq; jahlini chiqarmoq",
+      "RU": "провоцировать"
     },
     {
       "num": 63,
       "word": "indulge",
       "def": "to allow oneself to enjoy the pleasure of",
-      "UZ": "o'zini berib qo'ymoq, ruxsat berish",
-      "RU": "потворствовать, позволять себе"
+      "UZ": "zavqlanib berilmoq",
+      "RU": "позволять себе; потворствовать"
     },
     {
       "num": 64,
       "word": "entrenched",
       "def": "firmly established and unlikely to change",
-      "UZ": "mustahkam o'rnashgan, o'zgarmas",
-      "RU": "укоренившийся, прочно установившийся"
+      "UZ": "ildiz otgan",
+      "RU": "укоренившийся"
     },
     {
       "num": 65,
       "word": "inherent",
       "def": "built-in, existing in something as a permanent or essential characteristic",
-      "UZ": "xos, tabiiy, ajralmas",
-      "RU": "присущий, свойственный, врождённый"
+      "UZ": "ajralmas",
+      "RU": "присущий"
     },
     {
       "num": 66,
       "word": "vernacular",
       "def": "everyday informal language, local dialect",
-      "UZ": "xalq tili, so'zlashuv tili",
-      "RU": "народный язык, местный диалект"
+      "UZ": "mahalliy til; sheva",
+      "RU": "народный язык"
     }
   ],
   "3": [
@@ -470,231 +470,231 @@
       "num": 67,
       "word": "inquisition",
       "def": "interrogation, questioning",
-      "UZ": "so'roq, tergov, so'rash",
-      "RU": "инквизиция, допрос, расследование"
+      "UZ": "surishtiruv",
+      "RU": "инквизиция"
     },
     {
       "num": 68,
       "word": "anecdote",
       "def": "a short personal story",
-      "UZ": "latifa, qisqa shaxsiy hikoya",
-      "RU": "анекдот, короткая история"
+      "UZ": "kichik hikoya",
+      "RU": "анекдот"
     },
     {
       "num": 69,
       "word": "malign",
       "def": "evil in nature, harmful",
-      "UZ": "yomon, zararli, yomon niyatli",
-      "RU": "злонамеренный, вредоносный"
+      "UZ": "yovuz; zararli",
+      "RU": "злонамеренный"
     },
     {
       "num": 70,
       "word": "anomaly",
       "def": "oddity, something that is not normal",
-      "UZ": "g'ayritabiiy holat, anomaliya",
-      "RU": "аномалия, отклонение"
+      "UZ": "odatdan tashqari holat",
+      "RU": "аномалия"
     },
     {
       "num": 71,
       "word": "inhibit",
       "def": "to hold someone or something back, to suppress, to prevent",
-      "UZ": "to'sqinlik qilmoq, ushlab turmoq",
-      "RU": "сдерживать, подавлять, препятствовать"
+      "UZ": "to'sqinlik qilmoq",
+      "RU": "сдерживать"
     },
     {
       "num": 72,
       "word": "mutable",
       "def": "changeable",
-      "UZ": "o'zgaruvchan, o'zgarishi mumkin",
-      "RU": "изменчивый, переменчивый"
+      "UZ": "o'zgartirsa bo'ladigan",
+      "RU": "изменчивый"
     },
     {
       "num": 73,
       "word": "petty",
       "def": "1) of little importance 2) caring too much about trivial matters",
-      "UZ": "mayda, ahamiyatsiz; mayda-chuyda narsalarga ahamiyat beradigan",
-      "RU": "мелкий, ничтожный; мелочный"
+      "UZ": "arzimas; mayda-chuydachi",
+      "RU": "мелочный"
     },
     {
       "num": 74,
       "word": "avid",
       "def": "passionate about something",
-      "UZ": "qizg'in, ishtiyoqli",
-      "RU": "страстный, жадный (к чему-либо)"
+      "UZ": "ishqiboz",
+      "RU": "увлечённый"
     },
     {
       "num": 75,
       "word": "invoke",
       "def": "to call on or refer to something",
-      "UZ": "chaqirmoq, murojaat qilmoq, eslatmoq",
-      "RU": "призывать, ссылаться на"
+      "UZ": "yordamga chaqirmoq; tayanmoq",
+      "RU": "призывать; ссылаться на"
     },
     {
       "num": 76,
       "word": "imprudent",
       "def": "foolish, reckless",
-      "UZ": "ehtiyotsiz, o'ylamasdan qiladigan",
-      "RU": "неблагоразумный, опрометчивый"
+      "UZ": "ehtiyotsiz",
+      "RU": "неблагоразумный"
     },
     {
       "num": 77,
       "word": "tenacity",
       "def": "persistence, determination",
-      "UZ": "qat'iyat, o'jarlik, bardoshlilik",
-      "RU": "упорство, настойчивость"
+      "UZ": "qat'iyat",
+      "RU": "упорство"
     },
     {
       "num": 78,
       "word": "venerable",
       "def": "respected",
-      "UZ": "hurmatga sazovor, ulug'",
-      "RU": "почтенный, уважаемый"
+      "UZ": "hurmatga sazovor",
+      "RU": "почтенный"
     },
     {
       "num": 79,
       "word": "authoritarian",
       "def": "enforcing strict obedience to authority",
-      "UZ": "avtoritar, qattiq itoat talab qiluvchi",
+      "UZ": "avtoritar; qattiqqo'l",
       "RU": "авторитарный"
     },
     {
       "num": 80,
       "word": "quarrel",
       "def": "an angry argument or disagreement",
-      "UZ": "janjal, tortishuv",
-      "RU": "ссора, перебранка"
+      "UZ": "janjal",
+      "RU": "ссора"
     },
     {
       "num": 81,
       "word": "yield",
       "def": "1) to produce or generate (a result) 2) to surrender",
-      "UZ": "hosil berish; taslim bo'lish",
-      "RU": "давать (урожай/результат); уступать"
+      "UZ": "hosil bermoq; taslim bo'lmoq",
+      "RU": "давать урожай; уступать"
     },
     {
       "num": 82,
       "word": "ambivalent",
       "def": "having mixed feelings",
-      "UZ": "ikki xil his-tuyg'uli, noaniq",
-      "RU": "амбивалентный, противоречивый"
+      "UZ": "ikki xil tuyg'uli",
+      "RU": "амбивалентный"
     },
     {
       "num": 83,
       "word": "endeavor",
       "def": "to try hard to do something",
-      "UZ": "harakat qilmoq, urinmoq",
-      "RU": "стараться, прилагать усилия"
+      "UZ": "tirishmoq",
+      "RU": "стараться"
     },
     {
       "num": 84,
       "word": "insurrection",
       "def": "a violent uprising or rebellion",
-      "UZ": "isyon, qo'zg'olon",
-      "RU": "восстание, мятеж"
+      "UZ": "qo'zg'olon",
+      "RU": "восстание"
     },
     {
       "num": 85,
       "word": "contemplate",
       "def": "to think about for a long time",
-      "UZ": "o'ylab ko'rmoq, chuqur o'ylamoq",
-      "RU": "созерцать, размышлять"
+      "UZ": "chuqur o'ylamoq",
+      "RU": "размышлять"
     },
     {
       "num": 86,
       "word": "compel",
       "def": "to force someone to do something",
-      "UZ": "majbur qilmoq",
-      "RU": "заставлять, принуждать"
+      "UZ": "majburlamoq",
+      "RU": "заставлять"
     },
     {
       "num": 87,
       "word": "feasible",
       "def": "possible to do easily or conveniently",
-      "UZ": "amalga oshirilishi mumkin, mumkin",
-      "RU": "осуществимый, выполнимый"
+      "UZ": "bajarsa bo'ladigan",
+      "RU": "осуществимый"
     },
     {
       "num": 88,
       "word": "conjecture",
       "def": "an opinion or conclusion that is unproven, a guess",
-      "UZ": "taxmin, faraz",
-      "RU": "догадка, предположение"
+      "UZ": "isbotlanmagan taxmin",
+      "RU": "догадка"
     },
     {
       "num": 89,
       "word": "arbitrary",
       "def": "based on random choice or personal impulse, rather than any reason or system",
-      "UZ": "o'zboshimchalik bilan, asossiz",
-      "RU": "произвольный, случайный"
+      "UZ": "asossiz; o'zboshimcha",
+      "RU": "произвольный"
     },
     {
       "num": 90,
       "word": "reinforce",
       "def": "to make stronger",
-      "UZ": "mustahkamlash, kuchaytirish",
-      "RU": "укреплять, усиливать"
+      "UZ": "mustahkamlamoq",
+      "RU": "укреплять"
     },
     {
       "num": 91,
       "word": "to temper",
       "def": "to serve as a neutralizing or counterbalancing force to something",
-      "UZ": "yumshatmoq, muvozanatlashtirmoq",
-      "RU": "смягчать, умерять"
+      "UZ": "yumshatmoq",
+      "RU": "смягчать"
     },
     {
       "num": 92,
       "word": "decree",
       "def": "an official order or command",
-      "UZ": "farmon, buyruq",
-      "RU": "указ, постановление"
+      "UZ": "farmon",
+      "RU": "указ"
     },
     {
       "num": 93,
       "word": "brevity",
       "def": "concise use of words in writing or speech",
-      "UZ": "qisqalik, ixchamlik",
-      "RU": "краткость, лаконичность"
+      "UZ": "qisqalik",
+      "RU": "краткость"
     },
     {
       "num": 94,
       "word": "equivocal",
       "def": "open to more than one interpretation; unclear",
-      "UZ": "ikki xil talqin qilinadigan, noaniq",
-      "RU": "двусмысленный, неопределённый"
+      "UZ": "ikki xil tushuniladigan",
+      "RU": "двусмысленный"
     },
     {
       "num": 95,
       "word": "stronghold",
       "def": "a place that is strongly defended, a fortress",
-      "UZ": "qal'a, mustahkam joy",
-      "RU": "оплот, крепость, твердыня"
+      "UZ": "qal'a",
+      "RU": "оплот"
     },
     {
       "num": 96,
       "word": "conceive",
       "def": "to form or create a plan or idea",
-      "UZ": "o'ylab topmoq, tasavvur qilmoq",
-      "RU": "задумывать, представлять"
+      "UZ": "tasavvur qilmoq; o'ylab chiqmoq",
+      "RU": "задумать; представить"
     },
     {
       "num": 97,
       "word": "vanity",
       "def": "excessive pride in one’s own appearance or achievements",
-      "UZ": "mag'rurlik, o'zini maqtash",
-      "RU": "тщеславие, суетность"
+      "UZ": "manmanlik",
+      "RU": "тщеславие; тщетность"
     },
     {
       "num": 98,
       "word": "sluggish",
       "def": "slow-moving",
-      "UZ": "sekin, sust, dangasa",
-      "RU": "вялый, медлительный"
+      "UZ": "sust",
+      "RU": "вялый"
     },
     {
       "num": 99,
       "word": "intuition",
       "def": "instinct, the ability to understand something immediately",
-      "UZ": "intuitsiya, sezgi",
+      "UZ": "sezgi",
       "RU": "интуиция"
     }
   ],
@@ -703,232 +703,232 @@
       "num": 100,
       "word": "inexorable",
       "def": "impossible to stop or prevent",
-      "UZ": "to'xtatib bo'lmaydigan, muqarrar",
-      "RU": "неумолимый, неизбежный"
+      "UZ": "to'xtatib bo'lmaydigan",
+      "RU": "неумолимый"
     },
     {
       "num": 101,
       "word": "engender",
       "def": "to cause or give rise to (a feeling, situation, or condition)",
-      "UZ": "keltirib chiqarmoq, tug'dirmoq",
-      "RU": "порождать, вызывать"
+      "UZ": "keltirib chiqarmoq",
+      "RU": "порождать"
     },
     {
       "num": 102,
       "word": "temperament",
       "def": "a person’s nature, character, or frame of mind",
-      "UZ": "temperament, xarakter",
-      "RU": "темперамент, характер"
+      "UZ": "fe'l-atvor",
+      "RU": "темперамент"
     },
     {
       "num": 103,
       "word": "upheaval",
       "def": "a sudden change or disruption, chaos",
-      "UZ": "to'ntarish, tartibsizlik, o'zgarish",
-      "RU": "переворот, потрясение, хаос"
+      "UZ": "keskin o'zgarish; tartibsizlik",
+      "RU": "потрясение"
     },
     {
       "num": 104,
       "word": "embrace",
       "def": "to welcome with open arms, to accept or support willingly",
-      "UZ": "quchoqlamoq; qabul qilmoq, qo'llab-quvvatlamoq",
-      "RU": "обнимать; принимать, поддерживать"
+      "UZ": "quchoqlamoq; qo'llab-quvvatlamoq",
+      "RU": "обнимать; принимать"
     },
     {
       "num": 105,
       "word": "substantiate",
       "def": "to show to be true",
-      "UZ": "isbotlamoq, tasdiqlamoq",
-      "RU": "подтверждать, обосновывать"
+      "UZ": "isbotlamoq",
+      "RU": "подтверждать"
     },
     {
       "num": 106,
       "word": "superficial",
       "def": "shallow, on the surface",
-      "UZ": "yuzaki, sayoz",
+      "UZ": "yuzaki",
       "RU": "поверхностный"
     },
     {
       "num": 107,
       "word": "sovereignty",
       "def": "supreme power or authority",
-      "UZ": "mustaqillik, suverenitet",
-      "RU": "суверенитет, верховная власть"
+      "UZ": "oliy hokimiyat; mustaqillik",
+      "RU": "суверенитет"
     },
     {
       "num": 108,
       "word": "lavish",
       "def": "luxurious",
-      "UZ": "hashamatli, mo'l-ko'l",
-      "RU": "роскошный, щедрый"
+      "UZ": "hashamatli",
+      "RU": "роскошный"
     },
     {
       "num": 109,
       "word": "crux",
       "def": "the essence, the main point",
-      "UZ": "asosiy nuqta, mohiyat",
-      "RU": "суть, ключевой момент"
+      "UZ": "asl mohiyat",
+      "RU": "суть"
     },
     {
       "num": 110,
       "word": "indifference",
       "def": "lack of interest and concern",
-      "UZ": "loqaydlik, befarqlik",
-      "RU": "безразличие, равнодушие"
+      "UZ": "befarqlik",
+      "RU": "безразличие"
     },
     {
       "num": 111,
       "word": "tact",
       "def": "skillfulness and sensitivity in dealing with others or difficult issues",
-      "UZ": "odob, sezgirlik, tact",
-      "RU": "тактичность, чувство такта"
+      "UZ": "nozik muomala",
+      "RU": "тактичность"
     },
     {
       "num": 112,
       "word": "abundant",
       "def": "plentiful",
-      "UZ": "mo'l, ko'p",
-      "RU": "обильный, изобильный"
+      "UZ": "mo'l-ko'l",
+      "RU": "обильный"
     },
     {
       "num": 113,
       "word": "viable",
       "def": "capable of working successfully, realistic, doable",
-      "UZ": "hayotiy, amalga oshirilishi mumkin",
-      "RU": "жизнеспособный, осуществимый"
+      "UZ": "ishlaydigan; real",
+      "RU": "жизнеспособный"
     },
     {
       "num": 114,
       "word": "scorn",
       "def": "contempt, the feeling that someone or something is worthless",
-      "UZ": "nafrat, mensimaslik",
-      "RU": "презрение, насмешка"
+      "UZ": "mensimaslik",
+      "RU": "презрение"
     },
     {
       "num": 115,
       "word": "transgress",
       "def": "misbehave, disobey",
-      "UZ": "qoidani buzmoq, noto'g'ri ish qilmoq",
-      "RU": "нарушать, преступать"
+      "UZ": "qoidani buzmoq",
+      "RU": "нарушать"
     },
     {
       "num": 116,
       "word": "analogy",
       "def": "a comparison between two things",
-      "UZ": "o'xshashlik, analogiya",
-      "RU": "аналогия, сходство"
+      "UZ": "o'xshatish",
+      "RU": "аналогия"
     },
     {
       "num": 117,
       "word": "objection",
       "def": "a reason for disagreeing",
-      "UZ": "e'tiroz, norozilik",
-      "RU": "возражение, протест"
+      "UZ": "e'tiroz",
+      "RU": "возражение"
     },
     {
       "num": 118,
       "word": "construe",
       "def": "to interpret in a particular way",
-      "UZ": "talqin qilmoq, tushunmoq",
-      "RU": "толковать, интерпретировать"
+      "UZ": "izohlamoq",
+      "RU": "толковать"
     },
     {
       "num": 119,
       "word": "procure",
       "def": "obtain, acquire",
-      "UZ": "olmoq, topib olmoq",
-      "RU": "доставать, приобретать"
+      "UZ": "qo'lga kiritmoq",
+      "RU": "доставать"
     },
     {
       "num": 120,
       "word": "evoke",
       "def": "to bring to mind",
-      "UZ": "eslatmoq, uyg'otmoq",
-      "RU": "вызывать (в памяти), пробуждать"
+      "UZ": "esga solmoq",
+      "RU": "вызывать"
     },
     {
       "num": 121,
       "word": "depiction",
       "def": "portrayal, illustration",
-      "UZ": "tasvir, ifoda",
-      "RU": "изображение, описание"
+      "UZ": "tasvir",
+      "RU": "изображение"
     },
     {
       "num": 122,
       "word": "burden",
       "def": "a difficulty, problem, or responsibility",
-      "UZ": "yuk, og'irlik, mas'uliyat",
-      "RU": "бремя, нагрузка"
+      "UZ": "og'ir yuk",
+      "RU": "бремя"
     },
     {
       "num": 123,
       "word": "recollection",
       "def": "a memory; the act of remembering",
-      "UZ": "xotira, eslash",
-      "RU": "воспоминание, память"
+      "UZ": "esdalik",
+      "RU": "воспоминание"
     },
     {
       "num": 124,
       "word": "tumult",
       "def": "confusion or disorder",
-      "UZ": "shovqin-suron, tartibsizlik",
-      "RU": "смятение, шум, беспорядок"
+      "UZ": "g'ala-g'ovur",
+      "RU": "смятение"
     },
     {
       "num": 125,
       "word": "concede",
       "def": "admit that something is true after first denying it",
-      "UZ": "tan olmoq, iqror bo'lish",
-      "RU": "признавать, уступать"
+      "UZ": "tan olmoq",
+      "RU": "признавать; уступать"
     },
     {
       "num": 126,
       "word": "demeanor",
       "def": "manner, attitude, appearance",
-      "UZ": "xulq-atvor, tutum",
-      "RU": "манера поведения, облик"
+      "UZ": "o'zini tutishi",
+      "RU": "манера поведения"
     },
     {
       "num": 127,
       "word": "emigration",
       "def": "the act of leaving one’s own country",
-      "UZ": "emigratsiya, mamlakatni tark etish",
+      "UZ": "boshqa mamlakatga ko'chib ketish",
       "RU": "эмиграция"
     },
     {
       "num": 128,
       "word": "irate",
       "def": "angry, furious",
-      "UZ": "g'azablangan, jahli chiqqan",
-      "RU": "разъярённый, гневный"
+      "UZ": "jahli chiqqan",
+      "RU": "разъярённый"
     },
     {
       "num": 129,
       "word": "tentative",
       "def": "unconfirmed, subject to change",
-      "UZ": "dastlabki, noaniq, o'zgarishi mumkin",
-      "RU": "предварительный, пробный"
+      "UZ": "hali aniq emas",
+      "RU": "предварительный"
     },
     {
       "num": 130,
       "word": "merely",
       "def": "only; just",
-      "UZ": "faqat, shunchaki",
-      "RU": "всего лишь, просто"
+      "UZ": "faqat; shunchaki",
+      "RU": "всего лишь"
     },
     {
       "num": 131,
       "word": "deceive",
       "def": "to trick or mislead someone",
-      "UZ": "aldamoq, chalg'itmoq",
-      "RU": "обманывать, вводить в заблуждение"
+      "UZ": "aldamoq",
+      "RU": "обманывать"
     },
     {
       "num": 132,
       "word": "trifling",
       "def": "unimportant, insignificant",
-      "UZ": "ahamiyatsiz, mayda",
-      "RU": "пустяковый, незначительный"
+      "UZ": "ahamiyatsiz",
+      "RU": "пустяковый"
     }
   ],
   "5": [
@@ -936,224 +936,224 @@
       "num": 133,
       "word": "labyrinthine",
       "def": "complicated or confusing",
-      "UZ": "labirintga o'xshash, murakkab, chalkash",
-      "RU": "лабиринтообразный, запутанный"
+      "UZ": "chigal",
+      "RU": "лабиринтообразный"
     },
     {
       "num": 134,
       "word": "decrepit",
       "def": "1) weak, disabled 2) in a run-down state, decayed",
-      "UZ": "eski, yaroqsiz, zaif",
-      "RU": "ветхий, дряхлый, разваливающийся"
+      "UZ": "majolsiz; yemirilgan",
+      "RU": "дряхлый"
     },
     {
       "num": 135,
       "word": "corroborate",
       "def": "to confirm, to verify",
-      "UZ": "tasdiqlamoq, kuchaytirmoq",
-      "RU": "подтверждать, подкреплять"
+      "UZ": "dalil bilan tasdiqlamoq",
+      "RU": "подтверждать"
     },
     {
       "num": 136,
       "word": "obstinacy",
       "def": "stubbornness, unwilling to change",
-      "UZ": "o'jarlik, qaysarlik",
-      "RU": "упрямство, упорство"
+      "UZ": "o'jarlik",
+      "RU": "упрямство"
     },
     {
       "num": 137,
       "word": "confinement",
       "def": "imprisonment, captivity",
-      "UZ": "qamoq, cheklov, hibsga olish",
-      "RU": "заключение, заточение"
+      "UZ": "qamoq; qamalib qolish",
+      "RU": "заключение"
     },
     {
       "num": 138,
       "word": "monotony",
       "def": "boredom, dullness, lack of variety",
-      "UZ": "bir xillik, zerikarlilik",
-      "RU": "монотонность, однообразие"
+      "UZ": "zerikarli bir xillik",
+      "RU": "монотонность"
     },
     {
       "num": 139,
       "word": "degrade",
       "def": "treat with disrespect",
-      "UZ": "kamsitmoq, pastga tushirmoq",
-      "RU": "унижать, деградировать"
+      "UZ": "kamsitmoq",
+      "RU": "унижать"
     },
     {
       "num": 140,
       "word": "dilemma",
       "def": "a situation in which a difficult choice has to be made between 2 or more alternatives",
-      "UZ": "ikki yo'lli tanlov, dilem ma",
+      "UZ": "qiyin tanlov",
       "RU": "дилемма"
     },
     {
       "num": 141,
       "word": "conventional",
       "def": "traditional, accepted, mainstream, standard",
-      "UZ": "oddiy, an'anaviy, standart",
-      "RU": "традиционный, общепринятый"
+      "UZ": "an'anaviy",
+      "RU": "традиционный"
     },
     {
       "num": 142,
       "word": "proliferate",
       "def": "increase or grow rapidly",
-      "UZ": "tez ko'paymoq, tarqalmoq",
-      "RU": "быстро размножаться, распространяться"
+      "UZ": "tez ko'paymoq",
+      "RU": "быстро размножаться"
     },
     {
       "num": 143,
       "word": "aesthetic",
       "def": "concerned with beauty or the appreciation of beauty",
-      "UZ": "estetik, go'zallikka oid",
+      "UZ": "go'zallikka oid",
       "RU": "эстетический"
     },
     {
       "num": 144,
       "word": "prominent",
       "def": "important; famous",
-      "UZ": "mashhur, ko'zga ko'ringan",
-      "RU": "выдающийся, видный"
+      "UZ": "mashhur; muhim",
+      "RU": "выдающийся"
     },
     {
       "num": 145,
       "word": "unwieldy",
       "def": "difficult to carry or move",
-      "UZ": "noqulay, og'ir, boshqarish qiyin",
-      "RU": "громоздкий, неудобный"
+      "UZ": "noqulay va og'ir",
+      "RU": "громоздкий"
     },
     {
       "num": 146,
       "word": "unilaterally",
       "def": "used to indicate that something is done by only one person or group, without the",
-      "UZ": "bir tomonlama, o'zaro kelishmagan holda",
+      "UZ": "bir tomonlama",
       "RU": "в одностороннем порядке"
     },
     {
       "num": 147,
       "word": "stimulate",
       "def": "to trigger, spark, or activate; to excite",
-      "UZ": "rag'batlantirmoq, uyg'otmoq",
-      "RU": "стимулировать, побуждать"
+      "UZ": "rag'batlantirmoq",
+      "RU": "стимулировать"
     },
     {
       "num": 148,
       "word": "abate",
       "def": "to become less intense or widespread",
-      "UZ": "kamaymoq, susaymoq",
-      "RU": "уменьшаться, стихать"
+      "UZ": "susaymoq",
+      "RU": "уменьшаться"
     },
     {
       "num": 149,
       "word": "diligent",
       "def": "hard-working",
-      "UZ": "mehnatsevar, tirishqoq",
-      "RU": "прилежный, усердный"
+      "UZ": "mehnatsevar",
+      "RU": "прилежный"
     },
     {
       "num": 150,
       "word": "relegate",
       "def": "to downgrade, to lower in rank or status",
-      "UZ": "pastga tushirmoq, surishtirmoq",
-      "RU": "понижать в должности, относить к"
+      "UZ": "darajasini pasaytirmoq",
+      "RU": "понижать"
     },
     {
       "num": 151,
       "word": "demur",
       "def": "to raise doubts or to protest",
-      "UZ": "e'tiroz bildirmoq, shubha qilmoq",
-      "RU": "возражать, выражать сомнение"
+      "UZ": "e'tiroz bildirmoq",
+      "RU": "возражать"
     },
     {
       "num": 152,
       "word": "novel",
       "def": "new or unusual in an interesting way",
-      "UZ": "yangi, noodatiy, qiziqarli",
-      "RU": "новый, оригинальный"
+      "UZ": "yangicha",
+      "RU": "оригинальный"
     },
     {
       "num": 153,
       "word": "abstract",
       "def": "existinginthoughtorasanideabutnothavingaphysicalorconcreteexistence;conceptual",
-      "UZ": "mavhum, abstrakt",
+      "UZ": "mavhum",
       "RU": "абстрактный"
     },
     {
       "num": 154,
       "word": "vestigial",
       "def": "undeveloped, nonfunctional",
-      "UZ": "qoldiq, rivojlanmagan, funksiyasiz",
-      "RU": "рудиментарный, остаточный"
+      "UZ": "qoldiq",
+      "RU": "рудиментарный"
     },
     {
       "num": 155,
       "word": "preoccupied with",
       "def": "obsessed with something",
-      "UZ": "band, o'ylangan, asosiy e'tibor bergan",
-      "RU": "поглощённый, озабоченный"
+      "UZ": "biror narsaga berilib ketgan",
+      "RU": "поглощённый"
     },
     {
       "num": 156,
       "word": "optimistic",
       "def": "hopeful and confident about the future",
-      "UZ": "optimistik, umidvor",
+      "UZ": "optimistik",
       "RU": "оптимистичный"
     },
     {
       "num": 157,
       "word": "remembrance",
       "def": "the act of remembering something; a memory",
-      "UZ": "eslash, xotira",
-      "RU": "воспоминание, память"
+      "UZ": "eslash",
+      "RU": "воспоминание"
     },
     {
       "num": 158,
       "word": "retain",
       "def": "to keep, to hold on to",
-      "UZ": "saqlab qolmoq, ushlab turmoq",
-      "RU": "сохранять, удерживать"
+      "UZ": "saqlab qolmoq",
+      "RU": "сохранять"
     },
     {
       "num": 159,
       "word": "susceptible",
       "def": "easily influenced or harmed by something; vulnerable",
-      "UZ": "ta'sirchan, zaif, sezgir",
-      "RU": "восприимчивый, чувствительный"
+      "UZ": "ta'sirchan",
+      "RU": "восприимчивый"
     },
     {
       "num": 160,
       "word": "strenuous",
       "def": "difficult, exhausting",
-      "UZ": "og'ir, kuch talab qiladigan",
-      "RU": "напряжённый, требующий усилий"
+      "UZ": "og'ir",
+      "RU": "напряжённый"
     },
     {
       "num": 161,
       "word": "enchantment",
       "def": "magic, charm, fascination",
-      "UZ": "sehr, joziba, maftunkorlik",
-      "RU": "очарование, волшебство"
+      "UZ": "sehr",
+      "RU": "очарование"
     },
     {
       "num": 162,
       "word": "subservient",
       "def": "prepared to obey others, submissive, less important",
-      "UZ": "itoatkor, bo'ysunuvchi",
-      "RU": "раболепный, подчинённый"
+      "UZ": "itoatkor",
+      "RU": "раболепный"
     },
     {
       "num": 163,
       "word": "empirical",
       "def": "based on experience rather than theory or pure logic",
-      "UZ": "empirik, tajribaga asoslangan",
-      "RU": "эмпирический, основанный на опыте"
+      "UZ": "empirik",
+      "RU": "эмпирический"
     },
     {
       "num": 164,
       "word": "hostile",
       "def": "unfriendly, threatening",
-      "UZ": "dushmanona, dushmanlik bilan",
+      "UZ": "dushmanona",
       "RU": "враждебный"
     }
   ],
@@ -1162,64 +1162,64 @@
       "num": 165,
       "word": "promulgate",
       "def": "to make widely known, to publicize",
-      "UZ": "e'lon qilmoq, tarqatmoq",
-      "RU": "обнародовать, провозглашать"
+      "UZ": "e'lon qilmoq",
+      "RU": "обнародовать"
     },
     {
       "num": 166,
       "word": "enact",
       "def": "to make law, to put into practice (a belief, idea, or suggestion)",
-      "UZ": "qonun qilmoq, amalga oshirmoq",
-      "RU": "вводить в действие, принимать (закон)"
+      "UZ": "qonun qilmoq",
+      "RU": "вводить в действие"
     },
     {
       "num": 167,
       "word": "abject",
       "def": "miserable, hopeless, awful",
-      "UZ": "fojiaiy, juda yomon, past",
-      "RU": "жалкий, униженный, отвратительный"
+      "UZ": "ayanchli",
+      "RU": "жалкий"
     },
     {
       "num": 168,
       "word": "expend",
       "def": "to use up, to consume",
-      "UZ": "sarflamoq, ishlatmoq",
-      "RU": "тратить, расходовать"
+      "UZ": "sarflamoq",
+      "RU": "тратить"
     },
     {
       "num": 169,
       "word": "yielding",
       "def": "giving in to or complying with the requests of others",
-      "UZ": "itoatkor, bo'ysunuvchi",
-      "RU": "уступчивый, податливый"
+      "UZ": "yon beruvchi",
+      "RU": "уступчивый"
     },
     {
       "num": 170,
       "word": "ignominious",
       "def": "embarrassing, shameful",
-      "UZ": "uyatli, sharmandali",
-      "RU": "позорный, бесславный"
+      "UZ": "uyatli",
+      "RU": "позорный"
     },
     {
       "num": 171,
       "word": "naive",
       "def": "showing a lack of experience, wisdom, or judgment",
-      "UZ": "sodda, tajribasiz, ishonuvchan",
+      "UZ": "ishonuvchan",
       "RU": "наивный"
     },
     {
       "num": 172,
       "word": "acquisition",
       "def": "something that is bought or obtained, an act of purchase",
-      "UZ": "sotib olish, egallash",
-      "RU": "приобретение, покупка"
+      "UZ": "sotib olish",
+      "RU": "приобретение"
     },
     {
       "num": 173,
       "word": "affluent",
       "def": "wealthy",
-      "UZ": "boy, farovon",
-      "RU": "состоятельный, богатый"
+      "UZ": "boy",
+      "RU": "состоятельный"
     },
     {
       "num": 174,
@@ -1232,99 +1232,99 @@
       "num": 175,
       "word": "pious",
       "def": "very religious or spiritual",
-      "UZ": "dindor, taqvodor",
-      "RU": "набожный, благочестивый"
+      "UZ": "dindor",
+      "RU": "набожный"
     },
     {
       "num": 176,
       "word": "aggregate",
       "def": "collection or sum total",
-      "UZ": "yig'indi, umumiy miqdor",
-      "RU": "совокупность, сумма"
+      "UZ": "yig'indi",
+      "RU": "совокупность"
     },
     {
       "num": 177,
       "word": "scatterbrained",
       "def": "disorganized, forgetful",
-      "UZ": "chalg'igan, unutuvchan, tartibsiz",
-      "RU": "рассеянный, забывчивый"
+      "UZ": "chalg'igan",
+      "RU": "рассеянный"
     },
     {
       "num": 178,
       "word": "yearn",
       "def": "to have an intense feeling of longing for something",
-      "UZ": "intilmoq, orzu qilmoq",
-      "RU": "страстно желать, тосковать"
+      "UZ": "qattiq istamoq",
+      "RU": "страстно желать"
     },
     {
       "num": 179,
-      "word": "consummate (adj.)",
+      "word": "consummate",
       "def": "complete or perfect, having a high degree of skill",
-      "UZ": "mukammal, eng yuqori darajadagi",
-      "RU": "совершенный, законченный"
+      "UZ": "mukammal",
+      "RU": "совершенный"
     },
     {
       "num": 180,
       "word": "endorse",
       "def": "to support",
-      "UZ": "qo'llab-quvvatlamoq, ma'qullamoq",
-      "RU": "одобрять, поддерживать"
+      "UZ": "qo'llab-quvvatlamoq",
+      "RU": "одобрять"
     },
     {
       "num": 181,
       "word": "ascertain",
       "def": "to find (something) out for certain",
-      "UZ": "aniqlamoq, bilib olmoq",
-      "RU": "устанавливать, выяснять"
+      "UZ": "aniqlamoq",
+      "RU": "устанавливать"
     },
     {
       "num": 182,
       "word": "onerous",
       "def": "involving a lot of effort, difficult",
-      "UZ": "og'ir, qiyin, yukli",
-      "RU": "обременительный, тяжёлый"
+      "UZ": "og'ir",
+      "RU": "обременительный"
     },
     {
       "num": 183,
-      "word": "objective (adj.)",
+      "word": "objective",
       "def": "fair-minded, not influenced by personal feelings",
-      "UZ": "xolis, obyektiv",
-      "RU": "объективный, беспристрастный"
+      "UZ": "xolis",
+      "RU": "объективный"
     },
     {
       "num": 184,
       "word": "aspire",
       "def": "to hope to achieve something or be successful",
-      "UZ": "intilmoq, orzu qilmoq",
-      "RU": "стремиться, претендовать"
+      "UZ": "intilmoq",
+      "RU": "стремиться"
     },
     {
       "num": 185,
       "word": "obsolete",
       "def": "no longer produced or used; out of date",
-      "UZ": "eski, ishlatilmaydigan, eskirgan",
-      "RU": "устаревший, вышедший из употребления"
+      "UZ": "eski",
+      "RU": "устаревший"
     },
     {
       "num": 186,
       "word": "inflammatory",
       "def": "arousing angry or violent feelings",
-      "UZ": "g'azablantiruvchi, qo'zg'atuvchi",
-      "RU": "провокационный, подстрекательский"
+      "UZ": "g'azablantiruvchi",
+      "RU": "провокационный"
     },
     {
       "num": 187,
       "word": "sentiment",
       "def": "a view of or attitude towards a situation or event; a general feeling or opinion",
-      "UZ": "hissiyot, fikr, munosabat",
-      "RU": "чувство, мнение, настроение"
+      "UZ": "hissiyot",
+      "RU": "чувство"
     },
     {
       "num": 188,
       "word": "candor",
       "def": "honesty",
-      "UZ": "samimiylik, ochiqlik",
-      "RU": "искренность, прямота"
+      "UZ": "samimiylik",
+      "RU": "искренность"
     },
     {
       "num": 189,
@@ -1337,29 +1337,29 @@
       "num": 190,
       "word": "prejudice",
       "def": "a dislike or unfair opinion (of someone) that is not based on reason or actual experience",
-      "UZ": "xurofot, oldindan shakllangan salbiy fikr",
-      "RU": "предубеждение, предрассудок"
+      "UZ": "oldindan shakllangan salbiy fikr",
+      "RU": "предубеждение"
     },
     {
       "num": 191,
       "word": "distinct",
       "def": "clearly separate and different",
-      "UZ": "aniq, farqli, alohida",
-      "RU": "отчётливый, различный"
+      "UZ": "farqli",
+      "RU": "отчётливый"
     },
     {
       "num": 192,
       "word": "deference",
       "def": "respect",
-      "UZ": "hurmat, ehtirom",
-      "RU": "почтение, уважение"
+      "UZ": "hurmat",
+      "RU": "почтение"
     },
     {
       "num": 193,
       "word": "extensive",
       "def": "large in amount or scale",
-      "UZ": "keng, katta miqyosli",
-      "RU": "обширный, широкий"
+      "UZ": "keng ko'lamli",
+      "RU": "обширный"
     },
     {
       "num": 194,
@@ -1372,22 +1372,22 @@
       "num": 195,
       "word": "articulate",
       "def": "having the ability to speak fluently and persuasively",
-      "UZ": "aniq ifodalovchi, notiq",
-      "RU": "чётко выражающий мысли, красноречивый"
+      "UZ": "ravon ifodalamoq",
+      "RU": "чётко выражать мысли"
     },
     {
       "num": 196,
       "word": "pristine",
       "def": "original and pure; not spoiled or worn from use",
-      "UZ": "sof, dastlabki, buzilmagan",
-      "RU": "первозданный, нетронутый"
+      "UZ": "buzilmagan",
+      "RU": "нетронутый"
     },
     {
       "num": 197,
       "word": "veranda",
       "def": "a porch or balcony",
-      "UZ": "ayvon, balkon",
-      "RU": "веранда, терраса"
+      "UZ": "ayvon",
+      "RU": "веранда"
     }
   ],
   "7": [
@@ -1395,232 +1395,232 @@
       "num": 198,
       "word": "atypical",
       "def": "unusual, uncommon",
-      "UZ": "noodatiy, g'ayrioddiy",
-      "RU": "нетипичный, необычный"
+      "UZ": "noodatiy",
+      "RU": "нетипичный"
     },
     {
       "num": 199,
       "word": "subjugate",
       "def": "to bring under domination or control, to conquer",
-      "UZ": "bo'ysundirmoq, zabt etmoq",
-      "RU": "подчинять, покорять"
+      "UZ": "bo'ysundirmoq",
+      "RU": "подчинять"
     },
     {
       "num": 200,
       "word": "ubiquitous",
       "def": "everywhere, universal",
-      "UZ": "hamma joyda uchraydigan, keng tarqalgan",
-      "RU": "вездесущий, повсеместный"
+      "UZ": "keng tarqalgan",
+      "RU": "повсеместный"
     },
     {
       "num": 201,
       "word": "altercation",
       "def": "a noisy argument or disagreement",
-      "UZ": "janjal, shovqinli tortishuv",
-      "RU": "перебранка, ссора"
+      "UZ": "janjal",
+      "RU": "перебранка"
     },
     {
       "num": 202,
       "word": "robust",
       "def": "strong and healthy, durable",
-      "UZ": "mustahkam, sog'lom, kuchli",
-      "RU": "крепкий, здоровый, надёжный"
+      "UZ": "mustahkam",
+      "RU": "крепкий"
     },
     {
       "num": 203,
       "word": "subvert",
       "def": "to damage or weaken the authority of an established system",
-      "UZ": "buzmoq, asoslarini yemirmoq",
-      "RU": "подрывать, свергать"
+      "UZ": "yemirmoq",
+      "RU": "подрывать"
     },
     {
       "num": 204,
       "word": "melodramatic",
       "def": "exaggerated, sensationalized, or overemotional",
-      "UZ": "haddan tashqari hissiy, dramatik",
-      "RU": "мелодраматический, преувеличенный"
+      "UZ": "haddan tashqari hissiy",
+      "RU": "мелодраматический"
     },
     {
       "num": 205,
       "word": "glut",
       "def": "an excess supply of something",
-      "UZ": "ortiqcha miqdor, to'yinish",
-      "RU": "избыток, перенасыщение"
+      "UZ": "ortiqcha miqdor",
+      "RU": "избыток"
     },
     {
       "num": 206,
       "word": "antipathy",
       "def": "hatred, dislike",
-      "UZ": "nafrat, yoqtirmaslik",
-      "RU": "антипатия, неприязнь"
+      "UZ": "nafrat",
+      "RU": "антипатия"
     },
     {
       "num": 207,
       "word": "perilous",
       "def": "dangerous",
-      "UZ": "xavfli, xavf-xatarli",
-      "RU": "опасный, рискованный"
+      "UZ": "xavfli",
+      "RU": "опасный"
     },
     {
       "num": 208,
       "word": "conception",
       "def": "1) origin or beginning 2) an idea or concept",
-      "UZ": "tushuncha; paydo bo'lish",
-      "RU": "зачатие; понятие, идея"
+      "UZ": "tushuncha; homila paydo bo'lishi",
+      "RU": "понятие; зачатие"
     },
     {
       "num": 209,
       "word": "repose",
       "def": "rest, relaxation",
-      "UZ": "dam olish, tinchlik",
-      "RU": "покой, отдых"
+      "UZ": "dam olish",
+      "RU": "покой"
     },
     {
       "num": 210,
       "word": "impede",
       "def": "to create difficulties for someone or something, resulting in delay",
-      "UZ": "to'sqinlik qilmoq, sekinlashtirmoq",
-      "RU": "препятствовать, мешать"
+      "UZ": "to'sqinlik qilmoq",
+      "RU": "препятствовать"
     },
     {
       "num": 211,
       "word": "contradiction",
       "def": "a combination of statements or ideas that are opposed to one another; inconsistency",
-      "UZ": "ziddiyat, qarama-qarshilik",
+      "UZ": "ziddiyat",
       "RU": "противоречие"
     },
     {
       "num": 212,
       "word": "judgmental",
       "def": "having an excessively critical point of view; disapproving",
-      "UZ": "hukm chiqaruvchi, tanqidiy",
-      "RU": "осуждающий, критичный"
+      "UZ": "hukm chiqaruvchi",
+      "RU": "осуждающий"
     },
     {
       "num": 213,
       "word": "dismal",
       "def": "depressing, gloomy",
-      "UZ": "g'amgin, qorong'u, yomon",
-      "RU": "мрачный, унылый"
+      "UZ": "g'amgin",
+      "RU": "мрачный"
     },
     {
       "num": 214,
       "word": "ambiguous",
       "def": "open to more than one interpretation; unclear",
-      "UZ": "ikki xil talqin qilinadigan, noaniq",
-      "RU": "двусмысленный, неоднозначный"
+      "UZ": "ikki xil talqin qilinadigan",
+      "RU": "двусмысленный"
     },
     {
       "num": 215,
       "word": "wayward",
       "def": "difficult to control or predict because of unusual behavior",
-      "UZ": "itoatsiz, o'zboshimcha",
-      "RU": "своенравный, непокорный"
+      "UZ": "itoatsiz",
+      "RU": "своенравный"
     },
     {
       "num": 216,
       "word": "implication",
       "def": "1) a conclusion that can be drawn from something 2) a consequence or result",
-      "UZ": "ma'no, natija, oqibat",
-      "RU": "подтекст, последствие"
+      "UZ": "tagma'no; oqibat",
+      "RU": "подтекст; следствие"
     },
     {
       "num": 217,
       "word": "deploy",
       "def": "to bring into effective action",
-      "UZ": "joylashtirmoq, ishga solmoq",
-      "RU": "развёртывать, применять"
+      "UZ": "joylashtirmoq",
+      "RU": "развёртывать"
     },
     {
       "num": 218,
       "word": "credibility",
       "def": "believability, authority",
-      "UZ": "ishonchlilik, ishonch darajasi",
-      "RU": "достоверность, авторитет"
+      "UZ": "ishonchlilik",
+      "RU": "достоверность"
     },
     {
       "num": 219,
       "word": "complacent",
       "def": "overly satisfied or pleased with oneself",
-      "UZ": "o'ziga ishongan, mamnun (haddan tashqari)",
+      "UZ": "o'zidan mamnun",
       "RU": "самодовольный"
     },
     {
       "num": 220,
       "word": "convoke",
       "def": "to summon, to call together",
-      "UZ": "chaqirmoq, yig'ish",
+      "UZ": "yig'ilishga chaqirmoq",
       "RU": "созывать"
     },
     {
       "num": 221,
       "word": "mocking",
       "def": "making fun of someone or something in a cruel way",
-      "UZ": "masxara qiluvchi, istehzoli",
-      "RU": "насмешливый, издевательский"
+      "UZ": "masxara qiluvchi",
+      "RU": "насмешливый"
     },
     {
       "num": 222,
       "word": "prospect",
       "def": "the possibility or likelihood of some future event occurring",
-      "UZ": "istiqbol, imkoniyat",
-      "RU": "перспектива, вероятность"
+      "UZ": "istiqbol",
+      "RU": "перспектива"
     },
     {
       "num": 223,
       "word": "amicable",
       "def": "friendly",
-      "UZ": "do'stona, tinch",
-      "RU": "дружественный, миролюбивый"
+      "UZ": "do'stona",
+      "RU": "дружественный"
     },
     {
       "num": 224,
       "word": "predecessor",
       "def": "someone or something that came before",
-      "UZ": "avvalgi, o'tmishdagi",
+      "UZ": "salaf",
       "RU": "предшественник"
     },
     {
       "num": 225,
       "word": "deter",
       "def": "to discourage (someone) from doing something",
-      "UZ": "to'sqinlik qilmoq, qo'rqitib to'xtatmoq",
-      "RU": "удерживать, отговаривать"
+      "UZ": "qaytarmoq",
+      "RU": "удерживать от"
     },
     {
       "num": 226,
       "word": "indignation",
       "def": "anger or annoyance",
-      "UZ": "g'azab, norozilik",
-      "RU": "возмущение, негодование"
+      "UZ": "g'azab",
+      "RU": "возмущение"
     },
     {
       "num": 227,
       "word": "fetter",
       "def": "to restrict or restrain, to put in chains",
-      "UZ": "zanjirlamoq, cheklamoq",
-      "RU": "сковывать, ограничивать"
+      "UZ": "zanjirlamoq",
+      "RU": "сковывать"
     },
     {
       "num": 228,
       "word": "rigid",
       "def": "stiff, firm, unchangeable",
-      "UZ": "qattiq, o'zgarmas, moslashuvchan emas",
-      "RU": "жёсткий, непреклонный"
+      "UZ": "qattiq",
+      "RU": "жёсткий"
     },
     {
       "num": 229,
       "word": "cultivate",
       "def": "to grow, to develop",
-      "UZ": "o'stirmoq, rivojlantirmoq",
-      "RU": "культивировать, развивать"
+      "UZ": "o'stirmoq; rivojlantirmoq",
+      "RU": "выращивать; развивать"
     },
     {
       "num": 230,
       "word": "juvenile",
       "def": "young, childish, immature",
-      "UZ": "yosh, bolalarcha, voyaga yetmagan",
-      "RU": "юношеский, незрелый"
+      "UZ": "voyaga yetmagan; bolalarcha",
+      "RU": "несовершеннолетний; юношеский"
     }
   ],
   "8": [
@@ -1628,225 +1628,225 @@
       "num": 231,
       "word": "convulsion",
       "def": "a sudden, violent, irregular movement of the body",
-      "UZ": "tutqanoq, to'satdan qimirlanish",
-      "RU": "судорога, конвульсия"
+      "UZ": "tutqanoq",
+      "RU": "судорога"
     },
     {
       "num": 232,
       "word": "devise",
       "def": "to plan or invent by careful thought",
-      "UZ": "o'ylab topmoq, ixtiro qilmoq",
-      "RU": "изобретать, разрабатывать"
+      "UZ": "o'ylab topmoq",
+      "RU": "изобретать"
     },
     {
       "num": 233,
       "word": "immure",
       "def": "to imprison someone against their will",
-      "UZ": "qamamoq, devor ichiga qamash",
-      "RU": "заключать в тюрьму, заточать"
+      "UZ": "qamamoq",
+      "RU": "заключать в тюрьму"
     },
     {
       "num": 234,
       "word": "perturb",
       "def": "to make someone anxious or unsettled; to disturb",
-      "UZ": "bezovta qilmoq, xavotirga solmoq",
-      "RU": "тревожить, нарушать спокойствие"
+      "UZ": "bezovta qilmoq",
+      "RU": "тревожить"
     },
     {
       "num": 235,
       "word": "solicitude",
       "def": "care or concern for someone or something",
-      "UZ": "g'amxo'rlik, tashvish",
-      "RU": "заботливость, беспокойство"
+      "UZ": "g'amxo'rlik",
+      "RU": "заботливость"
     },
     {
       "num": 236,
       "word": "pervasive",
       "def": "spreading widely throughout an area or group of people",
-      "UZ": "keng tarqalgan, hamma joyga kirib boruvchi",
-      "RU": "всепроникающий, повсеместный"
+      "UZ": "keng tarqalgan",
+      "RU": "всепроникающий"
     },
     {
       "num": 237,
       "word": "tyranny",
       "def": "cruel and abusive government or rule",
-      "UZ": "zulum, zo'ravonlik hukmronligi",
+      "UZ": "zulm",
       "RU": "тирания"
     },
     {
       "num": 238,
       "word": "apprehensive",
       "def": "anxious or fearful that something bad or unpleasant will happen",
-      "UZ": "xavotirlangan, qo'rqqan",
-      "RU": "опасающийся, тревожный"
+      "UZ": "xavotirlangan",
+      "RU": "опасающийся"
     },
     {
       "num": 239,
       "word": "provision",
       "def": "1) a condition or requirement in a legal document 2) the act of providing services or",
-      "UZ": "shart, band; ta'minlash",
-      "RU": "положение (в документе); обеспечение"
+      "UZ": "shart yoki band; ta'minot",
+      "RU": "положение; обеспечение"
     },
     {
       "num": 240,
       "word": "insolent",
       "def": "showing a rude lack of respect",
-      "UZ": "qo'pol, hurmatsiz",
-      "RU": "дерзкий, наглый"
+      "UZ": "qo'pol",
+      "RU": "дерзкий"
     },
     {
       "num": 241,
       "word": "consensus",
       "def": "general agreement",
-      "UZ": "kelishuv, umumiy fikr",
-      "RU": "консенсус, согласие"
+      "UZ": "kelishuv",
+      "RU": "консенсус"
     },
     {
       "num": 242,
       "word": "discord",
       "def": "disagreement between people",
-      "UZ": "kelishmovchilik, nizo",
-      "RU": "раздор, несогласие"
+      "UZ": "kelishmovchilik",
+      "RU": "раздор"
     },
     {
       "num": 243,
-      "word": "complement (verb)",
+      "word": "complement",
       "def": "to add to (something) in a way that enhances or completes it",
-      "UZ": "to'ldirmoq, uyg'unlashmoq",
-      "RU": "дополнять, гармонировать"
+      "UZ": "to'ldirmoq; uyg'unlashmoq",
+      "RU": "дополнять; гармонировать"
     },
     {
       "num": 244,
       "word": "mortify",
       "def": "to cause (someone) to feel embarrassed, ashamed, or humiliated",
-      "UZ": "uyaltirmoq, sharmanda qilmoq",
-      "RU": "унижать, приводить в смущение"
+      "UZ": "uyaltirmoq",
+      "RU": "унижать"
     },
     {
       "num": 245,
       "word": "dissipate",
       "def": "to disappear or evaporate",
-      "UZ": "tarqalmoq, yo'qolmoq",
-      "RU": "рассеиваться, исчезать"
+      "UZ": "tarqalmoq",
+      "RU": "рассеиваться"
     },
     {
       "num": 246,
       "word": "doctrine",
       "def": "a belief or set of beliefs",
-      "UZ": "ta'limot, doktrina",
-      "RU": "доктрина, учение"
+      "UZ": "ta'limot",
+      "RU": "доктрина"
     },
     {
       "num": 247,
       "word": "incomprehensible",
       "def": "not able to be understood",
       "UZ": "tushunib bo'lmaydigan",
-      "RU": "непонятный, непостижимый"
+      "RU": "непонятный"
     },
     {
       "num": 248,
       "word": "recount",
       "def": "to tell someone about something, to give a report of an event",
-      "UZ": "so'zlab berish, aytib berish",
-      "RU": "рассказывать, излагать"
+      "UZ": "so'zlab bermoq; qayta sanamoq",
+      "RU": "пересказывать; пересчитывать"
     },
     {
       "num": 249,
       "word": "inefficacious",
       "def": "unable to produce the intended result",
-      "UZ": "samarasiz, ishlamaydigan",
-      "RU": "неэффективный, бесполезный"
+      "UZ": "samarasiz",
+      "RU": "неэффективный"
     },
     {
       "num": 250,
       "word": "adversary",
       "def": "one’s opponent or enemy",
-      "UZ": "raqib, dushman",
-      "RU": "противник, соперник"
+      "UZ": "raqib",
+      "RU": "противник"
     },
     {
       "num": 251,
       "word": "endow",
       "def": "to provide, to supply",
-      "UZ": "ta'minlamoq, berish (qobiliyat)",
-      "RU": "наделять, одаривать"
+      "UZ": "ato etmoq",
+      "RU": "наделять"
     },
     {
       "num": 252,
       "word": "confound",
       "def": "to cause surprise or confusion in someone",
-      "UZ": "hayratga solmoq, chalkashtirmoq",
-      "RU": "сбивать с толку, поражать"
+      "UZ": "chalkashtirmoq; hayratga solmoq",
+      "RU": "сбивать с толку; поражать"
     },
     {
       "num": 253,
       "word": "assert",
       "def": "to state a fact or belief confidently and forcefully",
-      "UZ": "da'vo qilmoq, ishonch bilan aytmoq",
-      "RU": "утверждать, заявлять"
+      "UZ": "da'vo qilmoq",
+      "RU": "утверждать"
     },
     {
       "num": 254,
       "word": "undermine",
       "def": "to gradually damage or weaken someone or something",
-      "UZ": "asosi ni yemirmoq, zaiflashtirmoq",
-      "RU": "подрывать, ослаблять"
+      "UZ": "asosini yemirmoq",
+      "RU": "подрывать"
     },
     {
       "num": 255,
       "word": "paradox",
       "def": "a statement or situation that may be true but seems impossible or difficult to understand",
-      "UZ": "paradoks, ziddiyatli holat",
+      "UZ": "paradoks",
       "RU": "парадокс"
     },
     {
       "num": 256,
       "word": "apt",
       "def": "appropriate or suitable in the circumstances",
-      "UZ": "mos, munosib",
-      "RU": "подходящий, уместный"
+      "UZ": "mos; ehtimolli",
+      "RU": "подходящий; склонный"
     },
     {
       "num": 257,
       "word": "competent",
       "def": "having the necessary ability, knowledge, or skill to do something successfully",
-      "UZ": "malakali, qobiliyatli",
-      "RU": "компетентный, квалифицированный"
+      "UZ": "malakali",
+      "RU": "компетентный"
     },
     {
       "num": 258,
       "word": "severity",
       "def": "the quality of being very unpleasant, unkind, or difficult",
-      "UZ": "yomonlik, qattiqlik, noqulaylik",
-      "RU": "суровость, жёсткость"
+      "UZ": "jiddiylik",
+      "RU": "суровость"
     },
     {
       "num": 259,
       "word": "dismay",
       "def": "a feeling of shock and unhappiness",
-      "UZ": "hayrat va qayg'u, umidsizlik",
-      "RU": "смятение, уныние"
+      "UZ": "hayrat va qayg'u",
+      "RU": "смятение"
     },
     {
       "num": 260,
       "word": "usurp",
       "def": "to take power or control of something by force or without the right to do so",
       "UZ": "zo'rlik bilan egallamoq",
-      "RU": "узурпировать, незаконно захватывать"
+      "RU": "узурпировать"
     },
     {
       "num": 261,
       "word": "nostalgic",
       "def": "feeling happy and also slightly sad when you think about things that happened in the past",
-      "UZ": "nostaljik, o'tmishni sog'inuvchi",
+      "UZ": "o'tmishni sog'inuvchi",
       "RU": "ностальгический"
     },
     {
       "num": 262,
       "word": "ornate",
       "def": "having a lot of complex patterns or decoration",
-      "UZ": "bezakli, hashamatli bezatilgan",
-      "RU": "богато украшенный, витиеватый"
+      "UZ": "bezakli",
+      "RU": "богато украшенный"
     }
   ],
   "9": [
@@ -1854,78 +1854,78 @@
       "num": 263,
       "word": "hierarchy",
       "def": "a system in which people or things are put at various levels or ranks according to their",
-      "UZ": "ierarxiya, darajalar tizimi",
+      "UZ": "ierarxiya",
       "RU": "иерархия"
     },
     {
       "num": 264,
       "word": "irrational",
       "def": "not logical or reasonable",
-      "UZ": "mantiqsiz, aqlga sig'maydigan",
-      "RU": "иррациональный, неразумный"
+      "UZ": "mantiqsiz",
+      "RU": "иррациональный"
     },
     {
       "num": 265,
       "word": "bluster",
       "def": "talkintendedtoseemimportantorthreateningbutwhichisnottakenseriouslyandhaslittle",
-      "UZ": "bo'sh gap, tahdidli lekin asossiz gap",
-      "RU": "хвастовство, пустые угрозы"
+      "UZ": "asossiz tahdidlar",
+      "RU": "хвастовство"
     },
     {
       "num": 266,
       "word": "subordinate",
       "def": "having a lower or less important position",
-      "UZ": "pastroq, bo'ysunuvchi",
+      "UZ": "pastroq",
       "RU": "подчинённый"
     },
     {
       "num": 267,
       "word": "malicious",
       "def": "intending to cause harm; evil",
-      "UZ": "yomon niyatli, g'arazli",
-      "RU": "злонамеренный, злобный"
+      "UZ": "yomon niyatli",
+      "RU": "злонамеренный"
     },
     {
       "num": 268,
       "word": "amend",
       "def": "to revise, to make changes",
-      "UZ": "tuzatmoq, o'zgartirmoq",
-      "RU": "вносить поправки, исправлять"
+      "UZ": "tuzatmoq",
+      "RU": "вносить поправки"
     },
     {
       "num": 269,
       "word": "conform",
       "def": "to behave according to an expectation or rule",
-      "UZ": "moslashmoq, rioya qilmoq",
-      "RU": "соответствовать, подчиняться"
+      "UZ": "moslashmoq",
+      "RU": "соответствовать"
     },
     {
       "num": 270,
       "word": "tout",
       "def": "to advertise or praise something (often to sell it)",
-      "UZ": "reklama qilmoq, maqtamoq (sotish uchun)",
-      "RU": "рекламировать, расхваливать"
+      "UZ": "reklama qilmoq",
+      "RU": "рекламировать"
     },
     {
       "num": 271,
       "word": "permeate",
       "def": "to spread throughout something",
-      "UZ": "singib ketmoq, tarqalmoq",
-      "RU": "проникать, пропитывать"
+      "UZ": "singib ketmoq",
+      "RU": "проникать"
     },
     {
       "num": 272,
       "word": "incantation",
       "def": "a series of words said as a magic spell or charm",
-      "UZ": "sehrli so'zlar, duolar",
+      "UZ": "sehrli so'zlar",
       "RU": "заклинание"
     },
     {
       "num": 273,
       "word": "impervious",
       "def": "not able to be influenced, hurt, or damaged",
-      "UZ": "ta'sirlanmaydigan, o'tkazmaydigan",
-      "RU": "непроницаемый, невосприимчивый"
+      "UZ": "ta'sirlanmaydigan",
+      "RU": "непроницаемый"
     },
     {
       "num": 274,
@@ -1938,22 +1938,22 @@
       "num": 275,
       "word": "versatility",
       "def": "ability to adapt to many different functions or activities",
-      "UZ": "ko'p qirralilik, moslashuvchanlik",
-      "RU": "универсальность, разносторонность"
+      "UZ": "ko'p qirralilik",
+      "RU": "универсальность"
     },
     {
       "num": 276,
       "word": "proclaim",
       "def": "to announce officially or publicly",
-      "UZ": "e'lon qilmoq, e'lon qilib aytmoq",
-      "RU": "провозглашать, объявлять"
+      "UZ": "e'lon qilmoq",
+      "RU": "провозглашать"
     },
     {
       "num": 277,
       "word": "obeisance",
       "def": "deep respect",
-      "UZ": "chuqur hurmat, ta'zim",
-      "RU": "почтение, поклон"
+      "UZ": "chuqur hurmat",
+      "RU": "почтение"
     },
     {
       "num": 278,
@@ -1974,77 +1974,77 @@
       "word": "solitude",
       "def": "the state or situation of being alone",
       "UZ": "yolg'izlik",
-      "RU": "уединение, одиночество"
+      "RU": "уединение"
     },
     {
       "num": 281,
       "word": "deplete",
       "def": "to use up the supply or resources of",
-      "UZ": "tugatmoq, kamaytirmoq",
-      "RU": "истощать, исчерпывать"
+      "UZ": "tugatmoq",
+      "RU": "истощать"
     },
     {
       "num": 282,
       "word": "solemn",
       "def": "having or showing serious purpose and determination; formal",
-      "UZ": "jiddiy, tantanali",
-      "RU": "торжественный, серьёзный"
+      "UZ": "jiddiy",
+      "RU": "торжественный"
     },
     {
       "num": 283,
       "word": "proponent",
       "def": "a person who supports an idea, plan, or cause",
-      "UZ": "tarafdor, qo'llab-quvvatlovchi",
-      "RU": "сторонник, защитник"
+      "UZ": "tarafdor",
+      "RU": "сторонник"
     },
     {
       "num": 284,
       "word": "keen",
       "def": "sharp; highly developed (usually the senses)",
-      "UZ": "o'tkir; kuchli rivojlangan",
-      "RU": "острый; проницательный"
+      "UZ": "o'tkir; ishtiyoqli",
+      "RU": "острый; увлечённый"
     },
     {
       "num": 285,
       "word": "engulf",
       "def": "to surround and cover completely",
-      "UZ": "yutib yubormoq, qamrab olmoq",
-      "RU": "поглощать, охватывать"
+      "UZ": "yutib yubormoq",
+      "RU": "поглощать"
     },
     {
       "num": 286,
       "word": "diverge",
       "def": "to go in different directions from the same point, to become different",
-      "UZ": "ajralmoq, farqlanmoq",
-      "RU": "расходиться, отклоняться"
+      "UZ": "ajralmoq",
+      "RU": "расходиться"
     },
     {
       "num": 287,
       "word": "squalid",
       "def": "extremely dirty, poor, and unpleasant",
-      "UZ": "iflos, kambag'al, noxush",
-      "RU": "грязный, убогий"
+      "UZ": "iflos",
+      "RU": "грязный"
     },
     {
       "num": 288,
       "word": "hypothetical",
       "def": "imagined or suggested but not necessarily real or true",
-      "UZ": "faraziy, taxminiy",
+      "UZ": "faraziy",
       "RU": "гипотетический"
     },
     {
       "num": 289,
       "word": "pressing",
       "def": "urgent or needing to be dealt with immediately",
-      "UZ": "shoshilinch, dolzarb",
-      "RU": "насущный, срочный"
+      "UZ": "shoshilinch",
+      "RU": "насущный"
     },
     {
       "num": 290,
       "word": "solicitation",
       "def": "a request for money, information, or help",
-      "UZ": "so'rov, yordam so'rash",
-      "RU": "просьба, вымогательство"
+      "UZ": "iltimos bilan murojaat",
+      "RU": "обращение с просьбой"
     },
     {
       "num": 291,
@@ -2057,15 +2057,15 @@
       "num": 292,
       "word": "coarse",
       "def": "1) rough, not smooth 2) rude or offensive in manner or speech",
-      "UZ": "qo'pol; qo'pol gapiradigan",
-      "RU": "грубый; вульгарный"
+      "UZ": "dag'al",
+      "RU": "грубый; крупнозернистый"
     },
     {
       "num": 293,
       "word": "reproach",
       "def": "to criticize or express disapproval with someone",
-      "UZ": "tanbeh berish, ayblamoq",
-      "RU": "упрекать, порицать"
+      "UZ": "tanbeh berish",
+      "RU": "упрекать"
     }
   ],
   "10": [
@@ -2073,57 +2073,57 @@
       "num": 294,
       "word": "immerse",
       "def": "1) to put something completely under a liquid 2) to involve someone completely in an",
-      "UZ": "cho'miltirmoq; butunlay sho'ng'imoq",
+      "UZ": "suvga botirmoq; berilib shug'ullanmoq",
       "RU": "погружать; полностью вовлекать"
     },
     {
       "num": 295,
       "word": "clout",
       "def": "power and influence (especially in politics or business)",
-      "UZ": "ta'sir, kuch (siyosiy/biznes)",
-      "RU": "влияние, вес"
+      "UZ": "ta'sir",
+      "RU": "влияние"
     },
     {
       "num": 296,
       "word": "exacerbate",
       "def": "to make something that is already bad worse",
-      "UZ": "yomonlashtirmoq, kuchaytirmoq",
-      "RU": "обострять, усугублять"
+      "UZ": "yomonlashtirmoq",
+      "RU": "обострять"
     },
     {
       "num": 297,
       "word": "dubious",
       "def": "doubtful",
-      "UZ": "shubhali, ishonchsiz",
+      "UZ": "shubhali",
       "RU": "сомнительный"
     },
     {
       "num": 298,
       "word": "plausible",
       "def": "possibly true, able to be believed, reasonable",
-      "UZ": "ishonarli, mantiqiy",
-      "RU": "правдоподобный, вероятный"
+      "UZ": "ishonarli",
+      "RU": "правдоподобный"
     },
     {
       "num": 299,
       "word": "notion",
       "def": "a belief or idea",
-      "UZ": "tushuncha, g'oya",
-      "RU": "понятие, представление"
+      "UZ": "tushuncha",
+      "RU": "понятие"
     },
     {
       "num": 300,
       "word": "impartial",
       "def": "able to judge something fairly",
-      "UZ": "xolis, adolatli",
+      "UZ": "xolis",
       "RU": "беспристрастный"
     },
     {
       "num": 301,
       "word": "swath",
       "def": "a long strip or area of something",
-      "UZ": "uzun qator, zona",
-      "RU": "полоса, участок"
+      "UZ": "uzun tasma",
+      "RU": "полоса"
     },
     {
       "num": 302,
@@ -2136,22 +2136,22 @@
       "num": 303,
       "word": "earnest",
       "def": "sincere and serious",
-      "UZ": "jiddiy, samimiy",
-      "RU": "серьёзный, искренний"
+      "UZ": "jiddiy",
+      "RU": "серьёзный"
     },
     {
       "num": 304,
       "word": "vitality",
       "def": "life, energy, and strength",
-      "UZ": "hayotiylik, energiya",
-      "RU": "жизненная сила, энергия"
+      "UZ": "hayotiylik",
+      "RU": "жизненная сила"
     },
     {
       "num": 305,
       "word": "mimic",
       "def": "to imitate or copy (someone’s actions or words)",
       "UZ": "taqlid qilmoq",
-      "RU": "подражать, имитировать"
+      "RU": "подражать"
     },
     {
       "num": 306,
@@ -2164,14 +2164,14 @@
       "num": 307,
       "word": "practical",
       "def": "likely to succeed or be effective in real circumstances, relating to actual experience rather",
-      "UZ": "amaliy, ishlatish mumkin",
-      "RU": "практический, целесообразный"
+      "UZ": "amaliy",
+      "RU": "практический"
     },
     {
       "num": 308,
       "word": "ominous",
       "def": "suggesting something unpleasant will happen",
-      "UZ": "yomon alomatli, xavfli ko'rinishli",
+      "UZ": "yomon alomatli",
       "RU": "зловещий"
     },
     {
@@ -2185,106 +2185,106 @@
       "num": 310,
       "word": "pretense",
       "def": "a false display, an attempt to deceive",
-      "UZ": "soxta ko'rinish, aldamchilik",
-      "RU": "притворство, видимость"
+      "UZ": "soxta ko'rinish",
+      "RU": "притворство"
     },
     {
       "num": 311,
       "word": "egocentric",
       "def": "thinking only of oneself; self-centered",
-      "UZ": "o'zini o'ylaydigan, egoistik",
+      "UZ": "o'zini o'ylaydigan",
       "RU": "эгоцентричный"
     },
     {
       "num": 312,
       "word": "exploit",
       "def": "to make full use of (a resource), to use (a person) in an unfair or selfish way",
-      "UZ": "foydalanish; suiiste'mol qilmoq",
+      "UZ": "foydalanmoq; suiiste'mol qilmoq",
       "RU": "использовать; эксплуатировать"
     },
     {
       "num": 313,
       "word": "comprise",
       "def": "to consist of or to be made up of",
-      "UZ": "tashkil topmoq, iborat bo'lmoq",
-      "RU": "включать в себя, состоять из"
+      "UZ": "o'z ichiga olmoq",
+      "RU": "состоять из"
     },
     {
       "num": 314,
       "word": "plight",
       "def": "a dangerous, difficult, or otherwise unfortunate situation",
-      "UZ": "og'ir ahvol, qiyin holat",
+      "UZ": "og'ir ahvol",
       "RU": "тяжёлое положение"
     },
     {
       "num": 315,
       "word": "exemplify",
       "def": "to be a typical example of something",
-      "UZ": "namuna bo'lish, misol bo'lib xizmat qilmoq",
-      "RU": "служить примером, иллюстрировать"
+      "UZ": "misol bilan ko'rsatmoq",
+      "RU": "служить примером"
     },
     {
       "num": 316,
       "word": "momentous",
       "def": "very important (in reference to a decision or event)",
-      "UZ": "juda muhim, tarixiy ahamiyatli",
-      "RU": "важный, судьбоносный"
+      "UZ": "juda muhim",
+      "RU": "важный"
     },
     {
       "num": 317,
       "word": "reverberate",
       "def": "to continue to be heard; to echo repeatedly",
-      "UZ": "aks-sado berish, jaranglamoq",
-      "RU": "отзываться, резонировать"
+      "UZ": "aks-sado berish",
+      "RU": "отзываться"
     },
     {
       "num": 318,
       "word": "paternal",
       "def": "behaving or feeling as a father does toward his child",
-      "UZ": "otalik, ota kabi",
+      "UZ": "otalik",
       "RU": "отцовский"
     },
     {
       "num": 319,
       "word": "lament",
       "def": "to express sadness and regret about something",
-      "UZ": "nolish, afsuslanmoq",
-      "RU": "оплакивать, сетовать"
+      "UZ": "motam tutmoq",
+      "RU": "оплакивать"
     },
     {
       "num": 320,
       "word": "mediation",
       "def": "theprocessbywhichsomeonetriestoendadisagreementbyhelpingthetwosidestotalk",
-      "UZ": "vositachilik, kelishtirish",
+      "UZ": "vositachilik",
       "RU": "посредничество"
     },
     {
       "num": 321,
       "word": "miser",
       "def": "someone who has a great desire to possess money and hates to spend it",
-      "UZ": "baxil, ziqna",
-      "RU": "скупец, скряга"
+      "UZ": "baxil",
+      "RU": "скупец"
     },
     {
       "num": 322,
       "word": "supple",
       "def": "bending or able to be bent easily; not stiff; flexible",
-      "UZ": "egiluvchan, yumshoq",
-      "RU": "гибкий, податливый"
+      "UZ": "egiluvchan",
+      "RU": "гибкий"
     },
     {
       "num": 323,
       "word": "oblivious",
       "def": "not aware of what is happening around you",
-      "UZ": "beparvo, sezmaydigan",
-      "RU": "не замечающий, забывчивый"
+      "UZ": "sezmaydigan",
+      "RU": "не замечающий"
     },
     {
       "num": 324,
       "word": "sullen",
       "def": "silent and unpleasant; depressed; gloomy",
-      "UZ": "g'amgin, jimjit, norozi",
-      "RU": "угрюмый, мрачный"
+      "UZ": "g'amgin",
+      "RU": "угрюмый"
     }
   ],
   "11": [
@@ -2292,8 +2292,8 @@
       "num": 325,
       "word": "imperative",
       "def": "1) extremely important or urgent 2) something that needs to be done immediately",
-      "UZ": "zarur, shoshilinch; buyruq",
-      "RU": "настоятельный, необходимый"
+      "UZ": "zarur; buyruq",
+      "RU": "необходимый; повеление"
     },
     {
       "num": 326,
@@ -2306,134 +2306,134 @@
       "num": 327,
       "word": "tranquil",
       "def": "calm, quiet, and peaceful",
-      "UZ": "tinch, osoyishta",
-      "RU": "спокойный, мирный"
+      "UZ": "tinch",
+      "RU": "спокойный"
     },
     {
       "num": 328,
       "word": "cleave",
       "def": "to cut or split into at least two parts",
-      "UZ": "kesmoq, ikkiga bo'lmoq",
-      "RU": "раскалывать, рассекать"
+      "UZ": "yorib ajratmoq; yopishib turmoq",
+      "RU": "раскалывать; прилипать"
     },
     {
       "num": 329,
       "word": "reluctance",
       "def": "an unwillingness to do something",
-      "UZ": "istamaslik, ko'ngilsizlik",
-      "RU": "нежелание, неохота"
+      "UZ": "istamaslik",
+      "RU": "нежелание"
     },
     {
       "num": 330,
       "word": "misgiving",
       "def": "a feeling of doubt, uncertainty, or worry about a future event",
-      "UZ": "shubha, xavotir",
-      "RU": "опасение, сомнение"
+      "UZ": "shubha",
+      "RU": "опасение"
     },
     {
       "num": 331,
       "word": "sparse",
       "def": "small in number, often spread over a large area; scarce",
-      "UZ": "siyrak, kam",
-      "RU": "редкий, скудный"
+      "UZ": "siyrak",
+      "RU": "редкий"
     },
     {
       "num": 332,
       "word": "progenitor",
       "def": "originator, creator, founder",
-      "UZ": "ajdod, asoschi",
-      "RU": "прародитель, основатель"
+      "UZ": "ajdod",
+      "RU": "прародитель"
     },
     {
       "num": 333,
       "word": "absurd",
       "def": "ridiculous or completely unreasonable",
-      "UZ": "bema'ni, kulgili",
-      "RU": "абсурдный, нелепый"
+      "UZ": "bema'ni",
+      "RU": "абсурдный"
     },
     {
       "num": 334,
       "word": "premise",
       "def": "an idea or theory on which a statement or action is based; an assumption",
-      "UZ": "asos, faraz, premissa",
-      "RU": "посылка, исходное положение"
+      "UZ": "asosiy faraz",
+      "RU": "предпосылка"
     },
     {
       "num": 335,
       "word": "scrutinize",
       "def": "to examine someone or something very carefully",
       "UZ": "diqqat bilan tekshirmoq",
-      "RU": "тщательно изучать, рассматривать"
+      "RU": "тщательно изучать"
     },
     {
       "num": 336,
       "word": "supplemental",
       "def": "added to something else in order to improve it or complete it",
-      "UZ": "qo'shimcha, to'ldiruvchi",
+      "UZ": "qo'shimcha",
       "RU": "дополнительный"
     },
     {
       "num": 337,
       "word": "poignant",
       "def": "causing a feeling of sadness",
-      "UZ": "ta'sirli, achchiq (hissiy)",
-      "RU": "трогательный, острый"
+      "UZ": "yurakka tegadigan",
+      "RU": "пронзительный"
     },
     {
       "num": 338,
       "word": "obscure",
       "def": "not known to many people, difficult to understand",
-      "UZ": "noma'lum, tushunarsiz",
-      "RU": "неясный, малоизвестный"
+      "UZ": "noaniq; kam ma'lum",
+      "RU": "неясный; малоизвестный"
     },
     {
       "num": 339,
       "word": "ancestral",
       "def": "belonging to or inherited from one’s ancestors",
       "UZ": "ajdodlarga oid",
-      "RU": "родовой, наследственный"
+      "RU": "предковый"
     },
     {
       "num": 340,
       "word": "gregarious",
       "def": "fond of company; sociable",
-      "UZ": "ijtimoiy, do'stlikni yoqtiruvchi",
+      "UZ": "kirishimli",
       "RU": "общительный"
     },
     {
       "num": 341,
       "word": "exert",
       "def": "to use power or the ability to make something happen",
-      "UZ": "qo'llamoq, kuch ishlatmoq",
-      "RU": "прилагать (усилия), оказывать"
+      "UZ": "kuch sarflamoq; ta'sir o'tkazmoq",
+      "RU": "прилагать усилия; оказывать влияние"
     },
     {
       "num": 342,
       "word": "vigorous",
       "def": "strong, healthy, and full of energy",
-      "UZ": "kuchli, faol, energiyali",
-      "RU": "энергичный, сильный"
+      "UZ": "kuchli",
+      "RU": "энергичный"
     },
     {
       "num": 343,
       "word": "entreat",
       "def": "to ask someone sincerely or anxiously to do something",
-      "UZ": "iltimos qilmoq, yolvorish",
-      "RU": "умолять, просить"
+      "UZ": "iltimos qilmoq",
+      "RU": "умолять"
     },
     {
       "num": 344,
       "word": "desolation",
       "def": "a state of complete emptiness or destruction",
-      "UZ": "vayronalik, yolg'izlik",
-      "RU": "опустошение, запустение"
+      "UZ": "vayronalik",
+      "RU": "опустошение"
     },
     {
       "num": 345,
       "word": "notorious",
       "def": "famous for something bad",
-      "UZ": "yomon nom bilan mashhur",
-      "RU": "пресловутый, известный (дурной славой)"
+      "UZ": "yomon nom chiqargan",
+      "RU": "печально известный"
     },
     {
       "num": 346,
@@ -2446,78 +2446,78 @@
       "num": 347,
       "word": "pompous",
       "def": "feeling that one is better or more important than other people",
-      "UZ": "mag'rur, o'zini katta ko'rsatuvchi",
-      "RU": "напыщенный, важный"
+      "UZ": "dabdabali",
+      "RU": "напыщенный"
     },
     {
       "num": 348,
       "word": "disparage",
       "def": "to criticize someone or something in a way that shows a lack of respect",
-      "UZ": "kamsitmoq, pastga urmoq",
-      "RU": "уничижать, пренебрежительно отзываться"
+      "UZ": "kamsitmoq",
+      "RU": "уничижать"
     },
     {
       "num": 349,
       "word": "intact",
       "def": "complete and in the original state; not damaged",
-      "UZ": "butun, zarar ko'rmagan",
-      "RU": "неповреждённый, целый"
+      "UZ": "butun",
+      "RU": "неповреждённый"
     },
     {
       "num": 350,
       "word": "verdict",
       "def": "an opinion or judgment",
-      "UZ": "hukm, qaror",
-      "RU": "вердикт, решение"
+      "UZ": "hukm",
+      "RU": "вердикт"
     },
     {
       "num": 351,
       "word": "mundane",
       "def": "ordinary and dull",
-      "UZ": "oddiy, zerikarli, kundalik",
-      "RU": "обыденный, скучный"
+      "UZ": "kundalik",
+      "RU": "обыденный"
     },
     {
       "num": 352,
       "word": "spur",
       "def": "to encourage an activity or development, to cause something to develop faster",
-      "UZ": "rag'batlantirmoq, tezlashtirmoq",
-      "RU": "стимулировать, подгонять"
+      "UZ": "rag'batlantirmoq",
+      "RU": "стимулировать"
     },
     {
       "num": 353,
       "word": "sentinel",
       "def": "a guard whose job is to stand and keep watch",
-      "UZ": "qorovul, soqchi",
-      "RU": "часовой, страж"
+      "UZ": "qorovul",
+      "RU": "часовой"
     },
     {
       "num": 354,
       "word": "convey",
       "def": "to make (an idea or feeling) known or understandable to someone; to communicate",
-      "UZ": "yetkazmoq, ifodalamoq",
-      "RU": "передавать, выражать"
+      "UZ": "yetkazmoq; ifodalamoq",
+      "RU": "передавать; выражать"
     },
     {
       "num": 355,
       "word": "render",
       "def": "to cause someone or something to be in a particular state",
-      "UZ": "aylantirmoq (holatga)",
-      "RU": "делать, приводить в состояние"
+      "UZ": "holatga keltirmoq",
+      "RU": "приводить в состояние"
     },
     {
       "num": 356,
       "word": "manifest",
       "def": "to show something clearly, through signs or actions",
-      "UZ": "namoyon qilmoq, ko'rsatmoq",
-      "RU": "проявлять, обнаруживать"
+      "UZ": "namoyon qilmoq",
+      "RU": "проявлять"
     },
     {
       "num": 357,
       "word": "continuum",
       "def": "a continuous sequence; a range",
-      "UZ": "uzluksiz qator, continuum",
-      "RU": "континуум, непрерывный ряд"
+      "UZ": "uzluksizlik",
+      "RU": "непрерывность"
     }
   ],
   "12": [
@@ -2525,14 +2525,14 @@
       "num": 358,
       "word": "redress",
       "def": "to correct a wrong",
-      "UZ": "tuzatmoq, adolatni tiklamoq",
-      "RU": "исправлять, возмещать"
+      "UZ": "tuzatmoq; zararni qoplamoq",
+      "RU": "исправлять; возмещать"
     },
     {
       "num": 359,
       "word": "underscore",
       "def": "to emphasize the importance something",
-      "UZ": "ta'kidlamoq, urg'u berish",
+      "UZ": "ta'kidlamoq",
       "RU": "подчёркивать"
     },
     {
@@ -2540,14 +2540,14 @@
       "word": "enfeeble",
       "def": "to make someone or something very weak",
       "UZ": "zaiflashtirmoq",
-      "RU": "ослаблять, изнурять"
+      "RU": "ослаблять"
     },
     {
       "num": 361,
       "word": "disdain",
       "def": "dislike of someone or something that one feels does not deserve respect",
-      "UZ": "mensimaslik, nafrat",
-      "RU": "презрение, пренебрежение"
+      "UZ": "mensimaslik",
+      "RU": "презрение"
     },
     {
       "num": 362,
@@ -2561,21 +2561,21 @@
       "word": "posterity",
       "def": "all future generations of people",
       "UZ": "kelajak avlodlar",
-      "RU": "потомство, будущие поколения"
+      "RU": "потомство"
     },
     {
       "num": 364,
       "word": "sustain",
       "def": "to strengthen or support; to keep alive",
-      "UZ": "qo'llab-quvvatlamoq, saqlab qolmoq",
-      "RU": "поддерживать, сохранять"
+      "UZ": "qo'llab-quvvatlamoq; saqlab qolmoq",
+      "RU": "поддерживать; сохранять"
     },
     {
       "num": 365,
       "word": "sheer",
       "def": "1) not mixed with anything else; pure or complete 2) very large",
-      "UZ": "sof, to'liq; juda katta",
-      "RU": "чистый, полный; огромный"
+      "UZ": "sof; juda katta",
+      "RU": "чистый; огромный"
     },
     {
       "num": 366,
@@ -2588,85 +2588,85 @@
       "num": 367,
       "word": "artisan",
       "def": "a person who does skilled work with his or her hands",
-      "UZ": "hunarmand, usta",
-      "RU": "ремесленник, мастер"
+      "UZ": "hunarmand",
+      "RU": "ремесленник"
     },
     {
       "num": 368,
       "word": "subtle",
       "def": "not loud, bright, noticeable, or obvious",
-      "UZ": "nozik, sezilar-sezilmas",
-      "RU": "тонкий, едва уловимый"
+      "UZ": "nozik",
+      "RU": "тонкий"
     },
     {
       "num": 369,
       "word": "repudiate",
       "def": "to refuse to accept something or someone; to reject",
-      "UZ": "rad etmoq, tan olmaslik",
-      "RU": "отвергать, отрекаться"
+      "UZ": "rad etmoq",
+      "RU": "отвергать"
     },
     {
       "num": 370,
       "word": "meander",
       "def": "to follow a route that is not straight or direct",
-      "UZ": "egri-bugri oqmoq, aylanib yurmoq",
-      "RU": "извиваться, блуждать"
+      "UZ": "egri-bugri oqmoq",
+      "RU": "извиваться"
     },
     {
       "num": 371,
       "word": "effectual",
       "def": "successful in producing the intended results",
-      "UZ": "samarali, natija beradigan",
-      "RU": "действенный, эффективный"
+      "UZ": "samarali",
+      "RU": "действенный"
     },
     {
       "num": 372,
       "word": "meager",
       "def": "very small in amount or number",
-      "UZ": "kam, oz",
-      "RU": "скудный, недостаточный"
+      "UZ": "kam",
+      "RU": "скудный"
     },
     {
       "num": 373,
       "word": "tedious",
       "def": "boring, slow, and tiring",
-      "UZ": "zerikarli, charchatuvchi",
-      "RU": "утомительный, скучный"
+      "UZ": "zerikarli",
+      "RU": "утомительный"
     },
     {
       "num": 374,
       "word": "calibrate",
       "def": "to carefully measure or adjust",
-      "UZ": "sozlamoq, o'lchamoq",
-      "RU": "калибровать, настраивать"
+      "UZ": "sozlamoq",
+      "RU": "калибровать"
     },
     {
       "num": 375,
       "word": "potent",
       "def": "powerful, persuasive, or effective",
-      "UZ": "kuchli, ta'sirli",
-      "RU": "мощный, сильнодействующий"
+      "UZ": "kuchli",
+      "RU": "мощный"
     },
     {
       "num": 376,
       "word": "conducive",
       "def": "providing the right conditions for something to happen or exist; to help bring about",
-      "UZ": "yordam beruvchi, qulay",
+      "UZ": "yordam beradigan",
       "RU": "способствующий"
     },
     {
       "num": 377,
       "word": "reserved",
       "def": "tending to keep feelings or thoughts private; quiet",
-      "UZ": "o'zini tutgan, jim",
-      "RU": "сдержанный, замкнутый"
+      "UZ": "bosiq; band qilib qo'yilgan",
+      "RU": "сдержанный; зарезервированный"
     },
     {
       "num": 378,
       "word": "medley",
       "def": "a mixture of different things",
-      "UZ": "aralashma, to'plam",
-      "RU": "смесь, попурри"
+      "UZ": "aralashma",
+      "RU": "смесь"
     },
     {
       "num": 379,
@@ -2680,70 +2680,70 @@
       "word": "undulate",
       "def": "to move with a smooth wavelike motion",
       "UZ": "to'lqinlanmoq",
-      "RU": "волноваться, колебаться"
+      "RU": "колыхаться"
     },
     {
       "num": 381,
       "word": "magnitude",
       "def": "1) the great size or importance of something 2) the extent or degree of something",
-      "UZ": "kattalik, ahamiyat",
-      "RU": "величина, масштаб"
+      "UZ": "kattalik; ahamiyat",
+      "RU": "величина; масштаб"
     },
     {
       "num": 382,
       "word": "aggrandize",
       "def": "to make someone more powerful or important",
-      "UZ": "kattalashtirmoq, kuchaytirmoq",
-      "RU": "возвеличивать, увеличивать"
+      "UZ": "bo'rttirmoq",
+      "RU": "возвеличивать"
     },
     {
       "num": 383,
       "word": "pummel",
       "def": "to hit someone or something repeatedly",
-      "UZ": "urmoq, do'pposlamoq",
-      "RU": "колотить, избивать"
+      "UZ": "mushtlamoq",
+      "RU": "колотить"
     },
     {
       "num": 384,
       "word": "timid",
       "def": "easily frightened; shy",
-      "UZ": "qo'rqoq, uyatchan",
-      "RU": "робкий, боязливый"
+      "UZ": "uyatchan",
+      "RU": "робкий"
     },
     {
       "num": 385,
       "word": "bias",
       "def": "an unfair personal opinion that influences your judgment",
-      "UZ": "tarafkashlik, oldindan shakllangan fikr",
-      "RU": "предвзятость, предубеждение"
+      "UZ": "tarafkashlik",
+      "RU": "предвзятость"
     },
     {
       "num": 386,
       "word": "refine",
       "def": "to improve something by making small changes",
-      "UZ": "takomillashtirmoq, tozalamoq",
-      "RU": "усовершенствовать, очищать"
+      "UZ": "takomillashtirmoq; tozalamoq",
+      "RU": "совершенствовать; очищать"
     },
     {
       "num": 387,
       "word": "oscillate",
       "def": "to swing back and forth",
-      "UZ": "tebranmoq, u yoqdan bu yoqqa",
+      "UZ": "tebranmoq",
       "RU": "колебаться"
     },
     {
       "num": 388,
       "word": "esteem",
       "def": "respect and admiration for someone",
-      "UZ": "hurmat, qadr",
-      "RU": "уважение, почтение"
+      "UZ": "hurmat",
+      "RU": "уважение"
     },
     {
       "num": 389,
       "word": "displace",
       "def": "to force something or someone out of its usual or original place",
-      "UZ": "joyidan surmoq, almashtirmoq",
-      "RU": "вытеснять, смещать"
+      "UZ": "joyidan surmoq; almashtirmoq",
+      "RU": "вытеснять; смещать"
     },
     {
       "num": 390,
@@ -2758,71 +2758,71 @@
       "num": 391,
       "word": "ingenious",
       "def": "clever, original, and inventive (in reference to a person)",
-      "UZ": "aqlli, ijodiy, zukko",
-      "RU": "изобретательный, остроумный"
+      "UZ": "aqlli",
+      "RU": "изобретательный"
     },
     {
       "num": 392,
       "word": "constitute",
       "def": "to be the parts that form something",
-      "UZ": "tashkil etmoq, tashkil topmoq",
-      "RU": "составлять, образовывать"
+      "UZ": "tashkil etmoq",
+      "RU": "составлять"
     },
     {
       "num": 393,
       "word": "insatiable",
       "def": "impossible to satisfy",
-      "UZ": "to'ymaydigan, qanoatlanmaydigan",
+      "UZ": "to'ymaydigan",
       "RU": "ненасытный"
     },
     {
       "num": 394,
       "word": "volition",
       "def": "the power to make one’s own decisions",
-      "UZ": "iroda, o'z xohishi",
-      "RU": "воля, желание"
+      "UZ": "iroda",
+      "RU": "воля"
     },
     {
       "num": 395,
       "word": "relish",
       "def": "to like or enjoy something",
-      "UZ": "zavq olish, yoqtirish",
-      "RU": "наслаждаться, получать удовольствие"
+      "UZ": "zavq olish",
+      "RU": "наслаждаться"
     },
     {
       "num": 396,
       "word": "facilitate",
       "def": "to make (an action or process) possible or easier",
-      "UZ": "osonlashtirmoq, yordam berish",
-      "RU": "облегчать, способствовать"
+      "UZ": "osonlashtirmoq",
+      "RU": "облегчать"
     },
     {
       "num": 397,
       "word": "threshold",
       "def": "the level or point at which something starts",
-      "UZ": "chegara, boshlang'ich nuqta",
-      "RU": "порог, предел"
+      "UZ": "chegara",
+      "RU": "порог"
     },
     {
       "num": 398,
       "word": "reform",
       "def": "to make changes in something in order to improve it",
-      "UZ": "isloh qilmoq, o'zgartirmoq",
+      "UZ": "isloh qilmoq",
       "RU": "реформировать"
     },
     {
       "num": 399,
       "word": "sneer",
       "def": "to make a facial expression that shows disapproval or disrespect",
-      "UZ": "istehzo qilmoq, mensimaslik bilan kulmoq",
-      "RU": "усмехаться, насмехаться"
+      "UZ": "istehzoli kulmoq",
+      "RU": "усмехаться"
     },
     {
       "num": 400,
       "word": "profound",
       "def": "1) intense, extreme 2) requiring deep thought",
-      "UZ": "chuqur, jiddiy",
-      "RU": "глубокий, основательный"
+      "UZ": "chuqur",
+      "RU": "глубокий"
     }
   ]
 }
